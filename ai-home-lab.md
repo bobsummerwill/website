@@ -13,20 +13,6 @@ The lab is now run by **camel**, **donkey** and **grizzly** over the private tai
   Your browser does not support the video tag.
 </video>
 
-## Fleet
-
-| | **camel** | **donkey** | **grizzly** | **shadowfax** | **zebra** |
-|---|---|---|---|---|---|
-| Status | **Active** | **Active** | **Active** | **Sold** — 3 days on market | **Sold** — 3 days on market |
-| Role | Local LLM serving (llama.cpp), RPC worker | RPC worker (ggml-rpc-server) | Hermes Agent control plane, orchestration | GPU serving and orchestration | Local model serving and RPC |
-| Machine | Minisforum MS-S1 Max mini PC | Minisforum MS-S1 Max mini PC | ThinkPad X1 Carbon Gen 14 | Custom desktop | Mac mini (Mac16,11) |
-| CPU | AMD Ryzen AI Max+ 395, 16C/32T, up to 5.1 GHz, 64 MB L3 | AMD Ryzen AI Max+ 395, 16C/32T, up to 5.1 GHz, 64 MB L3 | Intel Core Ultra 7 355, 8C/8T | AMD Ryzen 9 9950X3D, 16C/32T, up to 5.76 GHz, 128 MB L3 | Apple M4 Pro, 14 cores (10 performance + 4 efficiency) |
-| GPU | AMD Radeon 8060S, 40 CU RDNA 3.5 | AMD Radeon 8060S, 40 CU RDNA 3.5 | Intel Arc (Panther Lake iGPU) | 2 x NVIDIA GeForce RTX 3090, 24 GB each, NVLink-bridged | Apple M4 Pro, 20-core GPU, Metal 4 |
-| Memory | 128 GB LPDDR5x-8000 unified | 128 GB LPDDR5x-8000 unified | 32 GB DDR5 | 64 GB DDR5 | 64 GB unified |
-| Storage | Dual M.2 NVMe SSD slots | Dual M.2 NVMe SSD slots | NVMe | WD_BLACK SN850X 4 TB NVMe | 1 TB Apple SSD (AP1024Z) |
-| Networking | Dual 10GbE, 2 x USB4 v2 (80 Gbps), Wi-Fi 7 | Dual 10GbE, 2 x USB4 v2 (80 Gbps), Wi-Fi 7 | 10 GbE | 10 GbE, 2.5 GbE, 5 GbE, Wi-Fi 7, Thunderbolt 3 | 10 GbE, Wi-Fi 6E, 3 x Thunderbolt 5 |
-| Operating system | Linux, amdgpu + ROCm 10.2 | Linux, amdgpu + ROCm 10.2 | Linux, Intel i915 / Xe | Ubuntu 24.04.5 LTS (kernel 7.0.0-38) | macOS 27.0.1 |
-
 ## camel
 
 camel is a Minisforum MS-S1 Max mini PC running Linux, serving local models over the tailnet.
