@@ -31,31 +31,63 @@ The lab is now run by **camel**, **donkey** and **grizzly** serving local models
 
 camel is a Minisforum MS-S1 Max mini PC powered by the AMD Ryzen AI Max+ 395 "Strix Halo" — 16 Zen 5 cores / 32 threads up to 5.1 GHz, 40-CU Radeon 8060S integrated graphics (RDNA 3.5), and 128 GB of LPDDR5x-8000 unified memory on a 256-bit bus shared with the GPU. It runs Linux with the amdgpu kernel driver and a hand-installed ROCm 10.2 userspace at `/home/camel/opt/rocm-10.2`, and is a member of the `render` and `video` groups for GPU access.
 
+### Hardware
+
+- **Machine:** Minisforum MS-S1 Max mini PC
+- **CPU:** AMD Ryzen AI Max+ 395 "Strix Halo" — 16 Zen 5 cores / 32 threads, up to 5.1 GHz, 64 MB L3
+- **GPU:** AMD Radeon 8060S, 40 CU RDNA 3.5 integrated graphics
+- **Memory:** 128 GB LPDDR5x-8000 unified (shared with GPU on a 256-bit bus)
+- **Storage:** Dual M.2 NVMe SSD slots
+- **Networking:** Dual 10GbE, 2 × USB4 v2 (80 Gbps), Wi-Fi 7
+- **Operating system:** Linux, amdgpu kernel driver, ROCm 10.2 userspace at `/home/camel/opt/rocm-10.2`
+- **GPU access:** member of `render` and `video` groups
+
+### Chassis
+
+2U rack-mountable aluminum case, built-in 320 W PSU, PCIe x16 slot, Wi-Fi 7.
+
 ### Serving stack
 
 - **llama.cpp `llama-server`** serves **deepseek-v4.1-flash** on port `8080` at `http://100.103.20.81:8080/v1`, live-verified end-to-end (~11–25 s round-trip for transcript cleanup).
 - camel joins donkey as an RPC worker when a model needs more memory than either machine has alone.
 
-### Chassis
-
-Minisforum MS-S1 Max form factor: 2U rack-mountable aluminum case, dual 10GbE, two USB4 v2 ports at 80 Gbps, PCIe x16 slot, built-in 320 W PSU, dual M.2 SSD slots, Wi-Fi 7.
-
 ## donkey
 
 donkey is a second Minisforum MS-S1 Max mini PC with the same configuration as camel: AMD Ryzen AI Max+ 395 "Strix Halo" (16 Zen 5 cores / 32 threads, 40-CU Radeon 8060S RDNA 3.5 GPU, 128 GB LPDDR5x-8000 unified memory), Linux, amdgpu kernel driver, ROCm 10.2 userspace at `/home/camel/opt/rocm-10.2`, and membership in the `render` and `video` groups. It serves as a second local-LLM host and RPC worker alongside camel.
+
+### Hardware
+
+- **Machine:** Minisforum MS-S1 Max mini PC
+- **CPU:** AMD Ryzen AI Max+ 395 "Strix Halo" — 16 Zen 5 cores / 32 threads, up to 5.1 GHz, 64 MB L3
+- **GPU:** AMD Radeon 8060S, 40 CU RDNA 3.5 integrated graphics
+- **Memory:** 128 GB LPDDR5x-8000 unified (shared with GPU on a 256-bit bus)
+- **Storage:** Dual M.2 NVMe SSD slots
+- **Networking:** Dual 10GbE, 2 × USB4 v2 (80 Gbps), Wi-Fi 7
+- **Operating system:** Linux, amdgpu kernel driver, ROCm 10.2 userspace at `/home/camel/opt/rocm-10.2`
+- **GPU access:** member of `render` and `video` groups
+
+### Chassis
+
+2U rack-mountable aluminum case, built-in 320 W PSU, PCIe x16 slot, Wi-Fi 7.
 
 ### Serving stack
 
 - **llama.cpp `llama-server`** on port `8080`, mirroring camel's endpoint for redundancy and load sharing.
 - donkey joins camel as an RPC worker for models that exceed a single machine's memory.
 
-### Chassis
-
-Minisforum MS-S1 Max form factor: 2U rack-mountable aluminum case, dual 10GbE, two USB4 v2 ports at 80 Gbps, PCIe x16 slot, built-in 320 W PSU, dual M.2 SSD slots, Wi-Fi 7.
-
 ## grizzly
 
-grizzly is an Intel Panther Lake custom desktop running Linux. It is powered by an Intel Core Ultra 7 355 (8 cores / 8 threads) with an integrated Intel Arc GPU (Panther Lake iGPU, PCI device `0xb090`) and 32 GB of DDR5 RAM. grizzly runs the Intel i915 / Xe graphics stack and serves as the lab's orchestration host.
+grizzly is an Intel Panther Lake custom desktop running Linux, serving as the lab's orchestration host.
+
+### Hardware
+
+- **Machine:** Custom desktop
+- **CPU:** Intel Core Ultra 7 355, 8 cores / 8 threads
+- **GPU:** Intel Arc integrated (Panther Lake iGPU, PCI device `0xb090`)
+- **Memory:** 32 GB DDR5
+- **Storage:** NVMe
+- **Networking:** 10 GbE
+- **Operating system:** Linux, Intel i915 / Xe graphics stack
 
 ### Serving stack
 
@@ -107,14 +139,6 @@ grizzly is an Intel Panther Lake custom desktop running Linux. It is powered by 
 - The server ran 999 GPU layers with flash attention, batch 1024 / ubatch 512, a **131,072-token context** and the alias `gemma-4-31b` on port `18080`, managed by the `com.zebra.llama-gemma` LaunchAgent so it was available after a reboot.
 - The local model cache also carried Qwen3.8-27B and Qwen3-30B-A3B Q4_K_M.
 - zebra could join shadowfax as an RPC worker when a model needed more memory than either machine had alone.
-
-### Health
-
-Measured 12 November 2026 with `smartctl` and `macmon`:
-
-- **SSD:** SMART overall **PASSED**; **0%** of rated endurance used; **5.60 TB written** and 48.3 TB read; zero media/data-integrity errors; 100% available spare; **281 power-on hours** and 133 power cycles.
-- **Thermals:** macOS never recorded a thermal or performance warning. Idle temperatures were about 38 °C CPU and 35 °C GPU. Under a 45-second sustained full-GPU inference load, the GPU stayed at 100% utilisation and its maximum clock (1576–1578 MHz) throughout — no throttling. Peak temperatures were 70.8 °C CPU and 89.2 °C GPU, with package power averaging 72 W (peak 77 W).
-- **Stability:** no kernel panics in the last 30 days of system logs, no panic reports on disk, and 15 days of uptime at check time.
 
 ## On the tailnet
 
