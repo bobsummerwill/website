@@ -5,7 +5,7 @@ permalink: /ai-home-lab/
 featured_image: /assets/images/home-ai-lab.jpg
 ---
 
-The lab is now run by **camel**, **donkey** and **grizzly** over the private tailnet. **shadowfax** and **zebra** were both sold on 13 November 2026; their details are retained below as historical records.
+The lab is now run by **camel**, **donkey** and **grizzly** over the private tailnet. **shadowfax** and **zebra** were both sold in November 2026; their details are retained below as historical records.
 
 <img src="{{ '/assets/images/home-ai-lab.jpg' | relative_url }}" alt="The AI home lab: camel and donkey workstations" style="width:100%;max-width:100%;border-radius:8px;margin-bottom:1rem;" />
 
