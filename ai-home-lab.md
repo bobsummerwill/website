@@ -4,7 +4,7 @@ title: "AI Home Lab"
 permalink: /ai-home-lab/
 ---
 
-The lab is now run by **camel**, **donkey** and **grizzly** serving local models over the private tailnet. shadowfax and zebra were both sold on 13 November 2026, after 3 days on the market each; their details are retained below as historical records.
+The lab is now run by **camel**, **donkey** and **grizzly** serving local models over the private tailnet. **shadowfax** and **zebra** were both sold on 13 November 2026, after 3 days on the market each; their details are retained below as historical records.
 
 <img src="{{ '/assets/images/home-ai-lab.jpg' | relative_url }}" alt="The AI home lab: camel and donkey workstations" style="width:100%;max-width:100%;border-radius:8px;margin-bottom:1rem;" />
 
@@ -63,7 +63,7 @@ grizzly is an Intel Panther Lake custom desktop running Linux. It is powered by 
 
 ## shadowfax (sold)
 
-shadowfax was a custom AMD desktop with two RTX 3090s joined by NVLink. It ran the large-model serving stack and the Hermes Agent gateway. It was listed at **US$5,100** (≈ C$7,200) on 10 November 2026 and sold with the EVGA 4-slot NVLink bridge for **C$8,500** (≈ US$6,000) on 13 November 2026 — **3 days on the market**. The bridge had been listed separately at US$1,000 and sold with the machine, also after 3 days. The [SOLD listing](/2026/11/10/shadowfax-dual-rtx-3090-workstation-for-sale/) has the full specifications and photos.
+**shadowfax** was a custom AMD desktop with two RTX 3090s joined by NVLink. It ran the large-model serving stack and the Hermes Agent gateway. It was listed at **US$5,100** (≈ C$7,200) on 10 November 2026 and sold with the EVGA 4-slot NVLink bridge for **C$8,500** (≈ US$6,000) on 13 November 2026 — **3 days on the market**. The bridge had been listed separately at US$1,000 and sold with the machine, also after 3 days. The [SOLD listing](/2026/11/10/shadowfax-dual-rtx-3090-workstation-for-sale/) has the full specifications and photos.
 
 ### Hardware
 
@@ -89,7 +89,7 @@ shadowfax was a custom AMD desktop with two RTX 3090s joined by NVLink. It ran t
 
 ## zebra (sold)
 
-zebra was a Mac mini with an M4 Pro, 64 GB of unified memory and 10 Gigabit Ethernet. It served local models and could act as an RPC worker. It had been left running for long stretches, but in practice it saw light, occasional use rather than a constant workload. It was listed at **US$2,500** (≈ C$3,500) on 10 November 2026 and sold for **C$3,500** (≈ US$2,500) on 13 November 2026 — **3 days on the market**. The [SOLD listing](/2026/11/10/zebra-mac-mini-m4-pro-for-sale/) has the full specifications and photos.
+**zebra** was a Mac mini with an M4 Pro, 64 GB of unified memory and 10 Gigabit Ethernet. It served local models and could act as an RPC worker. It had been left running for long stretches, but in practice it saw light, occasional use rather than a constant workload. It was listed at **US$2,500** (≈ C$3,500) on 10 November 2026 and sold for **C$3,500** (≈ US$2,500) on 13 November 2026 — **3 days on the market**. The [SOLD listing](/2026/11/10/zebra-mac-mini-m4-pro-for-sale/) has the full specifications and photos.
 
 ### Hardware
 
