@@ -8,7 +8,7 @@ This is a public statement by Bob Summerwill, last updated 29th February 2020, g
 
 Bob first announced the creation of this statement [on Twitter on 29th November 2017:](https://twitter.com/BobSummerwill/status/935924023287934977)
 
-_“ I have made a Conflict of Interests Statement on my website and will keep it updated in perpetuity. We are not playing games. We are now talking to heads of state, central bankers, Fortune 500 CEOs, etc. Ethics and transparency are critical.”_
+_“I have made a Conflict of Interests Statement on my website and will keep it updated in perpetuity. We are not playing games. We are now talking to heads of state, central bankers, Fortune 500 CEOs, etc. Ethics and transparency are critical.”_
 
 This statement is made in the spirit of full disclosure, to avoid any possible future accusation of conflict of interests or unethical financial conduct.
 
@@ -26,16 +26,12 @@ TODO – Version-control this document in git, and then anchor the hash on ETC m
   * Sad story: 
     * [530.01 ETH](https://etherscan.io/address/0xa9e3e285a37c3a22a00811d463a3bb35acef8ae7) (~$86K USD) was awarded to me by [Wanxiang Blockchain Labs](http://www.blockchainlabs.org/) in February 2016 for “Ethereum for Resource Constrained Devices” as [$10,000 in BlockGrantX #2](https://doublethink.co/2016/02/23/we-have-blockgrantx-funding/) but I forgot about it, and managed to lose the private keys.
 
-## 
-
 ## Canada Revenue Agency Tax filings
 
   * 2018 – [$15K CDN tax paid on $109K](/assets/images/external/wordpress/2019/11/cra_2018.png) CDN of income (14% tax) – this is $82K USD
   * 2017 – [$5K CDN tax paid on $76K](/assets/images/external/wordpress/2019/11/cra_2017.png) CDN of income (7% tax) – this is $58K USD
   * 2016 – [$6K CDN tax paid on $77K](/assets/images/external/wordpress/2019/11/cra_2016.png) CDN of income (8% tax) – this is $59K USD
   * 2015 – [$7K CDN tax paid on $70K](/assets/images/external/wordpress/2019/11/cra_2015.png) CDN of income (10% tax) – this is $54K USD
-
-## 
 
 ## Active Compensated Roles
 
@@ -49,8 +45,6 @@ TODO – Version-control this document in git, and then anchor the hash on ETC m
       * CTO and Co-Founder from April 2018.
       * [Alison Alexis](https://www.linkedin.com/in/alison-alexis-ca/) is the only other director and 50% shareholder (also my fiancé and we have a child together). Marc transferred his shares to Bob in August 2018. No money changed hands. Marc was just holding them and was not active in the company.
       * Paperwork as director and 50% shareholder completed August 2018.
-
-## 
 
 ## Uncompensated, informal relationships
 
