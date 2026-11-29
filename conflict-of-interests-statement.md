@@ -40,7 +40,7 @@ TODO – Version-control this document in git, and then anchor the hash on ETC m
       * Contract with ETC Cooperative from January 2019 ([announcement](https://web.archive.org/web/20190801100829/https://medium.com/ethereum-classic/welcome-bob-summerwill-to-the-etc-cooperative-baf16c85203)).
       * Contract with [Quantfury](https://quantfury.com) from June 2018 to December 2018 ([announcement](https://twitter.com/quantfury/status/1011648114845933568)).
     * History of Varro Technologies: 
-      * Company founded by [Alison Alexis](https://www.linkedin.com/in/alison-alexis-ca/) and [Marc Bellefeuille](https://www.linkedin.com/in/marc-bellefeuille-mba-cfa-frm-cfp-23876816/) in Toronto, Ontario in February 2018, with 50/50 share split and just the two directors.
+      * Company founded by [Alison Alexis](https://www.linkedin.com/in/alison-alexis-ca/) and [Marc Bellefeuille](https://www.dignitymemorial.com/en-ca/obituaries/toronto-on/jean-marc-bellefeuille-11810872) in Toronto, Ontario in February 2018, with 50/50 share split and just the two directors.
       * Unpaid advisor to Varro from March 2018 with an “unveiling” of Varro at [Ethereum Community Conference](https://ethcc.io) in Paris 8th March 2018.
       * CTO and Co-Founder from April 2018.
       * [Alison Alexis](https://www.linkedin.com/in/alison-alexis-ca/) is the only other director and 50% shareholder (also my fiancé and we have a child together). Marc transferred his shares to Bob in August 2018. No money changed hands. Marc was just holding them and was not active in the company.
