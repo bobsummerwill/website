@@ -2,6 +2,7 @@
 layout: page
 title: "AI Home Lab"
 permalink: /ai-home-lab/
+featured_image: /assets/images/home-ai-lab.jpg
 ---
 
 The lab is now run by **camel**, **donkey** and **grizzly** over the private tailnet. **shadowfax** and **zebra** were both sold on 13 November 2026, after 3 days on the market each; their details are retained below as historical records.
