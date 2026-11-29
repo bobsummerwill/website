@@ -27,6 +27,7 @@ camel is a Minisforum MS-S1 Max mini PC running Linux, serving local models over
 - **Networking:** Dual 10GbE, 2 × USB4 v2 (80 Gbps), Wi-Fi 7
 - **Operating system:** Linux, amdgpu kernel driver, ROCm 10.2 userspace at `/home/camel/opt/rocm-10.2`
 - **GPU access:** member of `render` and `video` groups
+- **Chassis:** 2U rack-mountable aluminum case, built-in 320 W PSU, PCIe x16 slot, Wi-Fi 7.
 
 ### Serving stack
 
@@ -47,6 +48,7 @@ donkey is a second Minisforum MS-S1 Max mini PC running Linux, providing RPC wor
 - **Networking:** Dual 10GbE, 2 × USB4 v2 (80 Gbps), Wi-Fi 7
 - **Operating system:** Linux, amdgpu kernel driver, ROCm 10.2 userspace at `/home/camel/opt/rocm-10.2`
 - **GPU access:** member of `render` and `video` groups
+- **Chassis:** 2U rack-mountable aluminum case, built-in 320 W PSU, PCIe x16 slot, Wi-Fi 7.
 
 ### Serving stack
 
