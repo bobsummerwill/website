@@ -120,31 +120,23 @@ grizzly is a 2026 ThinkPad X1 Carbon Gen 14 running Linux, serving as the lab's 
 - The local model cache also carried Qwen3.8-27B and Qwen3-30B-A3B Q4_K_M.
 - zebra could join shadowfax as an RPC worker when a model needed more memory than either machine had alone.
 
-## On the tailnet
-
-- [Tailscale](https://tailscale.com) provides the private mesh, MagicDNS names and ACL-based SSH access.
-- Current OpenAI-compatible endpoints:
-  - `http://camel:18080/v1` — deepseek-v4.1-flash, via llama.cpp `llama-server` (100.103.20.81:8080)
-- Hermes Agent (`hermes-gateway.service`) runs on **grizzly** as the lab's control plane, coordinating chat interfaces, model endpoints, tools, skills, memory and scheduled jobs across camel and donkey.
-- Access is per-device through Tailscale ACLs; no ports are forwarded to the internet.
-- While shadowfax and zebra were running, their endpoints were:
-  - `http://shadowfax:18080/v1` — Qwen3.8-27B, through the inference-only proxy
-  - `http://zebra:18080/v1` — Gemma-4-31B
-- With both machines sold, the `shadowfax` and `zebra` endpoints are gone. The tailnet itself remains in use for the family's laptops, phones and desktops.
-
-## On the tailnet (devices)
-
-- **camel** — 100.103.20.81 (`camel.tailbcc578.ts.net`), tag:lab — local LLM serving (llama-server on port 8080)
-- **donkey** — 100.113.252.80 (`donkey.tailbcc578.ts.net`), tag:lab — RPC worker (ggml-rpc-server on port 50052)
-- **grizzly** — 100.125.126.125 (`grizzly.tailbcc578.ts.net`), tag:lab — Hermes Agent control plane
-
 ## Hermes Agent
 
 Hermes Agent is the control plane for the lab: one gateway process connects the chat interfaces, model endpoints, tools, skills, memory and scheduled jobs. It runs on **grizzly** as `hermes-gateway.service`, started at boot, restarted on failure, and keeps its state under `~/.hermes`.
 
 ### Custom skills
 
-Most of the useful behavior here came from custom skills the agent wrote for this lab. They covered running and benchmarking the serving stack, publishing services on the tailnet and diagnosing peer or ACL problems, keeping long-running autonomous work anchored to GitHub issues and live state, and handling recurring personal finance and task workflows. Others wired in local browser automation, coding harnesses, email and file services.
+Custom skills extend Hermes Agent beyond its base capabilities. The live skill set covers:
+
+- **AI agents & models:** autonomous agent orchestration (claude-code, codex, computer-use), direct access to external models (gpt-6-astra via OpenAI), Qwen GGUF model downloads, red teaming
+- **Personal & finance:** Bob's job search (resume, positioning, outreach), Amazon.ca/Monarch transaction enrichment, Monarch HTML reports
+- **Website & publishing:** Jekyll post publishing for this site, Exocortex tailnet preview, Exocortex refresh on GitHub issue mutations
+- **GitHub & devops:** GitHub workflow management (PRs, issues, CI/CD), verifying GitHub remote truth via App tokens, live-canonical state sync to the openclaw-team mirror, cron prompt drift repair, software development, mcp client/bridge
+- **System & diagnostics:** crash diagnosis from coredumps, Omarchy skills, networking, media, email, smart home, gaming, social media, web, music creation, diagramming, domain, note-taking, feeds
+- **Research & data:** academic research and literature review, data science, productivity, work discipline (anomaly monitoring, verification gates, effort allocation)
+- **Apple / macOS:** native app integration, accessibility, iMessage, reminders, find-my
+
+Historical shadowfax-era skills (llama-cpp-shadowfax, shadowfax-serving-stack, shadowfax heartbeats and harnesses, shadowfax eval scaffolds) are retained but no longer active since the machine was sold.
 
 ---
 
