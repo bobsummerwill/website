@@ -170,7 +170,7 @@ Following this refactoring, it is getting much harder to justify any significant
 
 So what unique value does a C++ client bring to the table to justify ongoing spending, whether from the Foundation or from other community actors?
 
-The author's own interest in the C++ client was on the basis of [resource-constrained devices and portability](<https://doublethink.co/2015/11/30/first-working-ethereum-c-cross-builds/>), potential for the best raw performance, and a possibility that such a profile might also be a good fit for data centers. Those are interesting stories, but not entirely compelling. Parity has a very similar "profile".
+The author's own interest in the C++ client was on the basis of [resource-constrained devices and portability](<https://doublethinkco.wordpress.com/2015/11/30/first-working-ethereum-c-cross-builds/>), potential for the best raw performance, and a possibility that such a profile might also be a good fit for data centers. Those are interesting stories, but not entirely compelling. Parity has a very similar "profile".
 
 **With this huge growth in interest in Ethereum for private and consortium chain scenarios though, we have a fantastic new potential "niche" for the C++ client, which is Enterprise applications.**
 

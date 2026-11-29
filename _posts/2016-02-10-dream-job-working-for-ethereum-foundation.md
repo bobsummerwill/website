@@ -9,7 +9,7 @@ I am delighted to share the news that I will be starting my dream job on Monday,
 
 ![ethereum_040414](/assets/images/2016/02/ethereum_040414.jpg)
 
-As anybody who knows me will be aware, I've been **rather obsessed with Ethereum** over the past few months, and have been putting a lot of time and effort into the C++ client via [doublethink.co](http://doublethink.co), first with [Anthony Cros](https://twitter.com/anthony_cros) and then more recently on my own. It has been a real blast.
+As anybody who knows me will be aware, I've been **rather obsessed with Ethereum** over the past few months, and have been putting a lot of time and effort into the C++ client via [doublethink.co](https://doublethinkco.wordpress.com), first with [Anthony Cros](https://twitter.com/anthony_cros) and then more recently on my own. It has been a real blast.
 
 Now I get the opportunity to continue that work from the inside. This is a real honor for me. The Ethereum community is a delight, and I am ecstatic to have the opportunity to work directly as part of the Ethereum development team.
 

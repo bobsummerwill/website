@@ -11,7 +11,7 @@ My name is Bob Summerwill. I have been a professional software developer since 1
 
 I have been involved in blockchain since 2014 and have been an active participant in the Ethereum ecosystem in particular since 2015, working at the Ethereum Foundation, ConsenSys and the Enterprise Ethereum Alliance. I worked as a developer on the C++ Ethereum client at the Ethereum Foundation after several months in the community adding ARM Linux cross-build support to bring Ethereum to mobile Linux devices and smartwatches.
 
-<https://doublethink.co/2015/11/30/first-working-ethereum-c-cross-builds/>
+<https://doublethinkco.wordpress.com/2015/11/30/first-working-ethereum-c-cross-builds/>
 
 I spent 5 months in 2016 leading a failed attempt to relicense the C++ Ethereum client as Apache 2.0 so that the codebase could be contributed to Hyperledger. I have always been supportive of Hyperledger, recently speaking at the relaunch of the Hyperledger Vancouver Meetup. I have been participating in the Identity Working Group. I see Hyperledger as critical to the technology, providing an umbrella for open source development with a common IP and licensing policy and with the mature governance and collaboration project expertise of the the Linux Foundation standing behind the projects.
 

@@ -40,7 +40,7 @@ It was lovely to meet more of my tribe **in person** , though I did not actually
 ![](/assets/images/2018/03/mvimg_20180306_1842009061525121275337363.jpg)[Ali Pourdad](https://www.linkedin.com/in/alipourdad/) (Progessa)  
 ![](/assets/images/2018/03/mvimg_20180306_1841532340659519071580285.jpg)[James Dzidek](https://www.linkedin.com/in/dzidek/) (Microsoft)
 
-![](/assets/images/2018/03/mvimg_20180306_1841473625574431916827336.jpg)[Marc Bellefeuille](https://www.linkedin.com/in/marc-bellefeuille-mba-cfa-23876816/) (Manulife)  
+![](/assets/images/2018/03/mvimg_20180306_1841473625574431916827336.jpg)[Marc Bellefeuille](https://www.dignitymemorial.com/en-ca/obituaries/toronto-on/jean-marc-bellefeuille-11810872) (Manulife)  
 ![](/assets/images/2018/03/mvimg_20180306_1841388821233982559649518.jpg)[Oindrila Hazra](https://www.linkedin.com/in/oindrila-hazra-1461662b/) (24[7].ai)
 
 ![](/assets/images/2018/03/mvimg_20180306_1849314170376751945148355.jpg)Group shot - including [Justin Caravaggio](https://www.linkedin.com/in/justin-caravaggio-a01b8443/) at the very back, who must have been away when I was taking the individual photos.

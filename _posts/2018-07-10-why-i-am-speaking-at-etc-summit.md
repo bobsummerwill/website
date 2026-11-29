@@ -8,7 +8,7 @@ featured_image: /assets/images/2018/07/img_20180515_120327.jpg
 
 So I am delighted to announce that I will be speaking at [ETC Summit](https://etcsummit.com/) in Seoul this September.
 
-For anybody who isn't familiar with my personal history, I started following Ethereum in February 2014, meeting Vitalik for the first time in July of that year. I became an active part of the Ethereum community in 2015, initially working on [cross builds for Linux mobile and wearables](https://doublethink.co/2015/11/30/first-working-ethereum-c-cross-builds/).
+For anybody who isn't familiar with my personal history, I started following Ethereum in February 2014, meeting Vitalik for the first time in July of that year. I became an active part of the Ethereum community in 2015, initially working on [cross builds for Linux mobile and wearables](https://doublethinkco.wordpress.com/2015/11/30/first-working-ethereum-c-cross-builds/).
 
 I joined the Ethereum Foundation in [February 2016](https://bobsummerwill.com/2016/02/10/dream-job-working-for-ethereum-foundation/) to work on cpp-ethereum and Solidity, so I was "on the inside" at the time of the DAO Fork. I had a front-row seat for all of the drama that summer:
 

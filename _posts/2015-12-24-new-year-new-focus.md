@@ -10,7 +10,7 @@ The New Year is going to see a new phase of development here at **doublethinkco*
 
 ![80163578_80163157](/assets/images/2015/12/80163578_80163157.jpg)
 
-You're going to see a lot more hands-on work from this [old soldier](https://www.linkedin.com/in/bobsummerwill). I'm planning to finally get my hands dirty in the C++ code and start making concrete strides towards a [C++ Light Client](doublethink.co/ethereum-light-client/) after [our porting diversion](http://doublethink.co/2015/09/22/porting-ethereum-to-mobile-linux/).
+You're going to see a lot more hands-on work from this [old soldier](https://www.linkedin.com/in/bobsummerwill). I'm planning to finally get my hands dirty in the C++ code and start making concrete strides towards a [C++ Light Client](doublethink.co/ethereum-light-client/) after [our porting diversion](https://doublethinkco.wordpress.com/2015/09/22/porting-ethereum-to-mobile-linux/).
 
 [Anthony Cros](https://github.com/anthony-cros) has laid the foundations in the last few months. He has ground his way through lots of unglamorous build system work to give us the cross-build scripts inside [webthree-umbrella-cross](http://github.com/doublethinkco/webthree-umbrella-cross), and has got us working C++ cross-builds on:
 
@@ -27,7 +27,7 @@ Our flagship target device ([Gear S2 smartwatch](http://www.samsung.com/global/g
 
 ![20151020_063054](/assets/images/2015/10/20151020_063054.jpg)
 
-Anthony has [wrapped up](http://doublethink.co/2015/12/22/wrapping-up/) his contract for **doublethinkco** , and will be moving on to other projects. I would just like to take the opportunity to think him profoundly for everything he's done. I think it's fair to say that he have both learnt **a lot** in the process, and have equally high hopes for Ethereum.
+Anthony has [wrapped up](https://doublethinkco.wordpress.com/2015/12/22/wrapping-up/) his contract for **doublethinkco** , and will be moving on to other projects. I would just like to take the opportunity to think him profoundly for everything he's done. I think it's fair to say that he have both learnt **a lot** in the process, and have equally high hopes for Ethereum.
 
 So … it's just me for now, but that's fine. I've been a professional developer for nearly 20 years, with the vast majority of that on resource-constrained devices (games consoles) in C++. It will be a lot of fun.
 
