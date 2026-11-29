@@ -4,7 +4,7 @@ title: "AI Home Lab"
 permalink: /ai-home-lab/
 ---
 
-The lab is now run by **camel** and **donkey**, a pair of AMD Strix Halo workstations serving local models over the private tailnet. Shadowfax and Zebra were both sold on 13 November 2026, after 3 days on the market each; their details are retained below as historical records.
+The lab is now run by **camel**, **donkey** and **grizzly** serving local models over the private tailnet. Shadowfax and Zebra were both sold on 13 November 2026, after 3 days on the market each; their details are retained below as historical records.
 
 <img src="{{ '/assets/images/home-ai-lab.jpg' | relative_url }}" alt="The AI home lab: camel and donkey workstations" style="width:100%;max-width:100%;border-radius:8px;margin-bottom:1rem;" />
 
@@ -15,35 +15,51 @@ The lab is now run by **camel** and **donkey**, a pair of AMD Strix Halo worksta
 
 ## Fleet
 
-| | **camel** | **donkey** | **Shadowfax** | **Zebra** |
-|---|---|---|---|---|
-| Status | **Active** | **Active** | **Sold** — 3 days on market | **Sold** — 3 days on market |
-| Role | Local LLM serving (llama.cpp), RPC worker | Local LLM serving (llama.cpp), RPC worker | GPU serving and orchestration | Local model serving and RPC |
-| Machine | AMD Strix Halo workstation | AMD Strix Halo workstation | Custom desktop | Mac mini (Mac16,11) |
-| CPU | AMD Strix Halo (gfx1151) | AMD Strix Halo (gfx1151) | AMD Ryzen 9 9950X3D, 16C/32T, up to 5.76 GHz, 128 MB L3 | Apple M4 Pro, 14 cores (10 performance + 4 efficiency) |
-| GPU | AMD integrated (RDNA 3.5), amdgpu | AMD integrated (RDNA 3.5), amdgpu | 2 x NVIDIA GeForce RTX 3090, 24 GB each, NVLink-bridged | Apple M4 Pro, 20-core GPU, Metal 4 |
-| Memory | Unified (shared with GPU) | Unified (shared with GPU) | 64 GB DDR5 | 64 GB unified |
-| Storage | NVMe | NVMe | WD_BLACK SN850X 4 TB NVMe | 1 TB Apple SSD (AP1024Z) |
-| Networking | 10 GbE | 10 GbE | 10 GbE, 2.5 GbE, 5 GbE, Wi-Fi 7, Thunderbolt 3 | 10 GbE, Wi-Fi 6E, 3 x Thunderbolt 5 |
-| Operating system | Linux, amdgpu + ROCm 10.2 | Linux, amdgpu + ROCm 10.2 | Ubuntu 24.04.5 LTS (kernel 7.0.0-38) | macOS 27.0.1 |
+| | **camel** | **donkey** | **grizzly** | **Shadowfax** | **Zebra** |
+|---|---|---|---|---|---|
+| Status | **Active** | **Active** | **Active** | **Sold** — 3 days on market | **Sold** — 3 days on market |
+| Role | Local LLM serving (llama.cpp), RPC worker | Local LLM serving (llama.cpp), RPC worker | Hermes Agent control plane, orchestration | GPU serving and orchestration | Local model serving and RPC |
+| Machine | Minisforum MS-S1 Max mini PC | Minisforum MS-S1 Max mini PC | Custom desktop (Intel Panther Lake) | Custom desktop | Mac mini (Mac16,11) |
+| CPU | AMD Ryzen AI Max+ 395, 16C/32T, up to 5.1 GHz, 64 MB L3 | AMD Ryzen AI Max+ 395, 16C/32T, up to 5.1 GHz, 64 MB L3 | Intel Core Ultra 7 355, 8C/8T | AMD Ryzen 9 9950X3D, 16C/32T, up to 5.76 GHz, 128 MB L3 | Apple M4 Pro, 14 cores (10 performance + 4 efficiency) |
+| GPU | AMD Radeon 8060S, 40 CU RDNA 3.5 | AMD Radeon 8060S, 40 CU RDNA 3.5 | Intel Arc (Panther Lake iGPU) | 2 x NVIDIA GeForce RTX 3090, 24 GB each, NVLink-bridged | Apple M4 Pro, 20-core GPU, Metal 4 |
+| Memory | 128 GB LPDDR5x-8000 unified | 128 GB LPDDR5x-8000 unified | 32 GB DDR5 | 64 GB DDR5 | 64 GB unified |
+| Storage | Dual M.2 NVMe SSD slots | Dual M.2 NVMe SSD slots | NVMe | WD_BLACK SN850X 4 TB NVMe | 1 TB Apple SSD (AP1024Z) |
+| Networking | Dual 10GbE, 2 x USB4 v2 (80 Gbps), Wi-Fi 7 | Dual 10GbE, 2 x USB4 v2 (80 Gbps), Wi-Fi 7 | 10 GbE | 10 GbE, 2.5 GbE, 5 GbE, Wi-Fi 7, Thunderbolt 3 | 10 GbE, Wi-Fi 6E, 3 x Thunderbolt 5 |
+| Operating system | Linux, amdgpu + ROCm 10.2 | Linux, amdgpu + ROCm 10.2 | Linux, Intel i915 / Xe | Ubuntu 24.04.5 LTS (kernel 7.0.0-38) | macOS 27.0.1 |
 
 ## camel
 
-camel is an AMD Strix Halo (gfx1151) workstation running Linux with the amdgpu kernel driver and a hand-installed ROCm 10.2 userspace at `/home/camel/opt/rocm-10.2`. It is a member of the `render` and `video` groups for GPU access, and runs the llama.cpp `llama-server` that exposes an OpenAI-compatible endpoint on the tailnet.
+camel is a Minisforum MS-S1 Max mini PC powered by the AMD Ryzen AI Max+ 395 "Strix Halo" — 16 Zen 5 cores / 32 threads up to 5.1 GHz, 40-CU Radeon 8060S integrated graphics (RDNA 3.5), and 128 GB of LPDDR5x-8000 unified memory on a 256-bit bus shared with the GPU. It runs Linux with the amdgpu kernel driver and a hand-installed ROCm 10.2 userspace at `/home/camel/opt/rocm-10.2`, and is a member of the `render` and `video` groups for GPU access.
 
 ### Serving stack
 
 - **llama.cpp `llama-server`** serves **deepseek-v4.1-flash** on port `8080` at `http://100.103.20.81:8080/v1`, live-verified end-to-end (~11–25 s round-trip for transcript cleanup).
 - camel joins donkey as an RPC worker when a model needs more memory than either machine has alone.
 
+### Chassis
+
+Minisforum MS-S1 Max form factor: 2U rack-mountable aluminum case, dual 10GbE, two USB4 v2 ports at 80 Gbps, PCIe x16 slot, built-in 320 W PSU, dual M.2 SSD slots, Wi-Fi 7.
+
 ## donkey
 
-donkey is a second AMD Strix Halo (gfx1151) workstation with the same configuration as camel: Linux, amdgpu, ROCm 10.2 at `/home/camel/opt/rocm-10.2`, and membership in the `render` and `video` groups. It serves as a second local-LLM host and RPC worker alongside camel.
+donkey is a second Minisforum MS-S1 Max mini PC with the same configuration as camel: AMD Ryzen AI Max+ 395 "Strix Halo" (16 Zen 5 cores / 32 threads, 40-CU Radeon 8060S RDNA 3.5 GPU, 128 GB LPDDR5x-8000 unified memory), Linux, amdgpu kernel driver, ROCm 10.2 userspace at `/home/camel/opt/rocm-10.2`, and membership in the `render` and `video` groups. It serves as a second local-LLM host and RPC worker alongside camel.
 
 ### Serving stack
 
 - **llama.cpp `llama-server`** on port `8080`, mirroring camel's endpoint for redundancy and load sharing.
 - donkey joins camel as an RPC worker for models that exceed a single machine's memory.
+
+### Chassis
+
+Minisforum MS-S1 Max form factor: 2U rack-mountable aluminum case, dual 10GbE, two USB4 v2 ports at 80 Gbps, PCIe x16 slot, built-in 320 W PSU, dual M.2 SSD slots, Wi-Fi 7.
+
+## grizzly
+
+grizzly is an Intel Panther Lake custom desktop running Linux. It is powered by an Intel Core Ultra 7 355 (8 cores / 8 threads) with an integrated Intel Arc GPU (Panther Lake iGPU, PCI device `0xb090`) and 32 GB of DDR5 RAM. grizzly runs the Intel i915 / Xe graphics stack and serves as the lab's orchestration host.
+
+### Serving stack
+
+- **Hermes Agent** — the lab's control plane runs here as `hermes-gateway.service`, started at boot, restarted on failure, and keeping its state under `~/.hermes`. Hermes connects the chat interfaces, model endpoints, tools, skills, memory and scheduled jobs, and coordinates work across camel and donkey.
 
 ## Shadowfax (sold)
 
@@ -106,15 +122,16 @@ Measured 12 November 2026 with `smartctl` and `macmon`:
 - Current OpenAI-compatible endpoints:
   - `http://camel:18080/v1` — deepseek-v4.1-flash, via llama.cpp `llama-server` (100.103.20.81:8080)
   - `http://donkey:18080/v1` — deepseek-v4.1-flash, via llama.cpp `llama-server`
+- Hermes Agent (`hermes-gateway.service`) runs on **grizzly** as the lab's control plane, coordinating chat interfaces, model endpoints, tools, skills, memory and scheduled jobs across camel and donkey.
 - Access is per-device through Tailscale ACLs; no ports are forwarded to the internet.
 - While Shadowfax and Zebra were running, their endpoints were:
   - `http://shadowfax:18080/v1` — Qwen3.8-27B, through the inference-only proxy
   - `http://zebra:18080/v1` — Gemma-4-31B
 - With both machines sold, the `shadowfax` and `zebra` endpoints are gone. The tailnet itself remains in use for the family's laptops, phones and desktops.
 
-## Hermes Agent (historical)
+## Hermes Agent
 
-Hermes Agent was the control plane for the lab: one gateway process connected the chat interfaces, model endpoints, tools, skills, memory and scheduled jobs. It ran on Shadowfax as `hermes-gateway.service`, started at boot, restarted on failure and kept its state under `~/.hermes`.
+Hermes Agent is the control plane for the lab: one gateway process connects the chat interfaces, model endpoints, tools, skills, memory and scheduled jobs. It runs on **grizzly** as `hermes-gateway.service`, started at boot, restarted on failure, and keeps its state under `~/.hermes`.
 
 ### Custom skills
 
@@ -122,4 +139,4 @@ Most of the useful behavior here came from custom skills the agent wrote for thi
 
 ---
 
-*Last updated 2026-11-29. camel and donkey are the active lab; Shadowfax and Zebra hardware and software details are retained as historical records.*
+*Last updated 2026-11-29. camel, donkey and grizzly are the active lab; Shadowfax and Zebra hardware and software details are retained as historical records.*
