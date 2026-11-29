@@ -4,7 +4,7 @@ title: "AI Home Lab"
 permalink: /ai-home-lab/
 ---
 
-The lab is now run by **camel**, **donkey** and **grizzly** serving local models over the private tailnet. **shadowfax** and **zebra** were both sold on 13 November 2026, after 3 days on the market each; their details are retained below as historical records.
+The lab is now run by **camel**, **donkey** and **grizzly** over the private tailnet. **shadowfax** and **zebra** were both sold on 13 November 2026, after 3 days on the market each; their details are retained below as historical records.
 
 <img src="{{ '/assets/images/home-ai-lab.jpg' | relative_url }}" alt="The AI home lab: camel and donkey workstations" style="width:100%;max-width:100%;border-radius:8px;margin-bottom:1rem;" />
 
@@ -18,8 +18,8 @@ The lab is now run by **camel**, **donkey** and **grizzly** serving local models
 | | **camel** | **donkey** | **grizzly** | **shadowfax** | **zebra** |
 |---|---|---|---|---|---|
 | Status | **Active** | **Active** | **Active** | **Sold** — 3 days on market | **Sold** — 3 days on market |
-| Role | Local LLM serving (llama.cpp), RPC worker | Local LLM serving (llama.cpp), RPC worker | Hermes Agent control plane, orchestration | GPU serving and orchestration | Local model serving and RPC |
-| Machine | Minisforum MS-S1 Max mini PC | Minisforum MS-S1 Max mini PC | Custom desktop (Intel Panther Lake) | Custom desktop | Mac mini (Mac16,11) |
+| Role | Local LLM serving (llama.cpp), RPC worker | RPC worker (ggml-rpc-server) | Hermes Agent control plane, orchestration | GPU serving and orchestration | Local model serving and RPC |
+| Machine | Minisforum MS-S1 Max mini PC | Minisforum MS-S1 Max mini PC | ThinkPad X1 Carbon Gen 14 | Custom desktop | Mac mini (Mac16,11) |
 | CPU | AMD Ryzen AI Max+ 395, 16C/32T, up to 5.1 GHz, 64 MB L3 | AMD Ryzen AI Max+ 395, 16C/32T, up to 5.1 GHz, 64 MB L3 | Intel Core Ultra 7 355, 8C/8T | AMD Ryzen 9 9950X3D, 16C/32T, up to 5.76 GHz, 128 MB L3 | Apple M4 Pro, 14 cores (10 performance + 4 efficiency) |
 | GPU | AMD Radeon 8060S, 40 CU RDNA 3.5 | AMD Radeon 8060S, 40 CU RDNA 3.5 | Intel Arc (Panther Lake iGPU) | 2 x NVIDIA GeForce RTX 3090, 24 GB each, NVLink-bridged | Apple M4 Pro, 20-core GPU, Metal 4 |
 | Memory | 128 GB LPDDR5x-8000 unified | 128 GB LPDDR5x-8000 unified | 32 GB DDR5 | 64 GB DDR5 | 64 GB unified |
@@ -29,7 +29,7 @@ The lab is now run by **camel**, **donkey** and **grizzly** serving local models
 
 ## camel
 
-camel is a Minisforum MS-S1 Max mini PC powered by the AMD Ryzen AI Max+ 395 "Strix Halo" — 16 Zen 5 cores / 32 threads up to 5.1 GHz, 40-CU Radeon 8060S integrated graphics (RDNA 3.5), and 128 GB of LPDDR5x-8000 unified memory on a 256-bit bus shared with the GPU. It runs Linux with the amdgpu kernel driver and a hand-installed ROCm 10.2 userspace at `/home/camel/opt/rocm-10.2`, and is a member of the `render` and `video` groups for GPU access.
+camel is a Minisforum MS-S1 Max mini PC running Linux, serving local models over the tailnet.
 
 ### Hardware
 
@@ -41,10 +41,6 @@ camel is a Minisforum MS-S1 Max mini PC powered by the AMD Ryzen AI Max+ 395 "St
 - **Networking:** Dual 10GbE, 2 × USB4 v2 (80 Gbps), Wi-Fi 7
 - **Operating system:** Linux, amdgpu kernel driver, ROCm 10.2 userspace at `/home/camel/opt/rocm-10.2`
 - **GPU access:** member of `render` and `video` groups
-
-### Chassis
-
-2U rack-mountable aluminum case, built-in 320 W PSU, PCIe x16 slot, Wi-Fi 7.
 
 ### Serving stack
 
@@ -53,7 +49,7 @@ camel is a Minisforum MS-S1 Max mini PC powered by the AMD Ryzen AI Max+ 395 "St
 
 ## donkey
 
-donkey is a second Minisforum MS-S1 Max mini PC with the same configuration as camel: AMD Ryzen AI Max+ 395 "Strix Halo" (16 Zen 5 cores / 32 threads, 40-CU Radeon 8060S RDNA 3.5 GPU, 128 GB LPDDR5x-8000 unified memory), Linux, amdgpu kernel driver, ROCm 10.2 userspace at `/home/camel/opt/rocm-10.2`, and membership in the `render` and `video` groups. It serves as a second local-LLM host and RPC worker alongside camel.
+donkey is a second Minisforum MS-S1 Max mini PC running Linux, providing RPC worker capacity to camel's llama-server over the tailnet.
 
 ### Hardware
 
@@ -66,26 +62,22 @@ donkey is a second Minisforum MS-S1 Max mini PC with the same configuration as c
 - **Operating system:** Linux, amdgpu kernel driver, ROCm 10.2 userspace at `/home/camel/opt/rocm-10.2`
 - **GPU access:** member of `render` and `video` groups
 
-### Chassis
-
-2U rack-mountable aluminum case, built-in 320 W PSU, PCIe x16 slot, Wi-Fi 7.
-
 ### Serving stack
 
-- **llama.cpp `llama-server`** on port `8080`, mirroring camel's endpoint for redundancy and load sharing.
+- **ggml-rpc-server** on port `50052`, providing RPC worker capacity to camel's llama-server for speculative decoding and distributed inference.
 - donkey joins camel as an RPC worker for models that exceed a single machine's memory.
 
 ## grizzly
 
-grizzly is an Intel Panther Lake custom desktop running Linux, serving as the lab's orchestration host.
+grizzly is a 2026 ThinkPad X1 Carbon Gen 14 running Linux, serving as the lab's orchestration host.
 
 ### Hardware
 
-- **Machine:** Custom desktop
+- **Machine:** ThinkPad X1 Carbon Gen 14 (21V7CTO1WW)
 - **CPU:** Intel Core Ultra 7 355, 8 cores / 8 threads
-- **GPU:** Intel Arc integrated (Panther Lake iGPU, PCI device `0xb090`)
+- **GPU:** Intel Arc integrated (Panther Lake iGPU)
 - **Memory:** 32 GB DDR5
-- **Storage:** NVMe
+- **Storage:** 1 TB NVMe (Micron MTFDKBA1T0TGW-2BP15ABLT)
 - **Networking:** 10 GbE
 - **Operating system:** Linux, Intel i915 / Xe graphics stack
 
@@ -95,7 +87,7 @@ grizzly is an Intel Panther Lake custom desktop running Linux, serving as the la
 
 ## shadowfax (sold)
 
-**shadowfax** was a custom AMD desktop with two RTX 3090s joined by NVLink. It ran the large-model serving stack and the Hermes Agent gateway. It was listed at **US$5,100** (≈ C$7,200) on 10 November 2026 and sold with the EVGA 4-slot NVLink bridge for **C$8,500** (≈ US$6,000) on 13 November 2026 — **3 days on the market**. The bridge had been listed separately at US$1,000 and sold with the machine, also after 3 days. The [SOLD listing](/2026/11/10/shadowfax-dual-rtx-3090-workstation-for-sale/) has the full specifications and photos.
+**shadowfax** was a custom AMD desktop running Ubuntu, sold on 13 November 2026 after 3 days on the market.
 
 ### Hardware
 
@@ -121,7 +113,7 @@ grizzly is an Intel Panther Lake custom desktop running Linux, serving as the la
 
 ## zebra (sold)
 
-**zebra** was a Mac mini with an M4 Pro, 64 GB of unified memory and 10 Gigabit Ethernet. It served local models and could act as an RPC worker. It had been left running for long stretches, but in practice it saw light, occasional use rather than a constant workload. It was listed at **US$2,500** (≈ C$3,500) on 10 November 2026 and sold for **C$3,500** (≈ US$2,500) on 13 November 2026 — **3 days on the market**. The [SOLD listing](/2026/11/10/zebra-mac-mini-m4-pro-for-sale/) has the full specifications and photos.
+**zebra** was a Mac mini M4 Pro running macOS, sold on 13 November 2026 after 3 days on the market.
 
 ### Hardware
 
@@ -145,7 +137,6 @@ grizzly is an Intel Panther Lake custom desktop running Linux, serving as the la
 - [Tailscale](https://tailscale.com) provides the private mesh, MagicDNS names and ACL-based SSH access.
 - Current OpenAI-compatible endpoints:
   - `http://camel:18080/v1` — deepseek-v4.1-flash, via llama.cpp `llama-server` (100.103.20.81:8080)
-  - `http://donkey:18080/v1` — deepseek-v4.1-flash, via llama.cpp `llama-server`
 - Hermes Agent (`hermes-gateway.service`) runs on **grizzly** as the lab's control plane, coordinating chat interfaces, model endpoints, tools, skills, memory and scheduled jobs across camel and donkey.
 - Access is per-device through Tailscale ACLs; no ports are forwarded to the internet.
 - While shadowfax and zebra were running, their endpoints were:
@@ -155,8 +146,8 @@ grizzly is an Intel Panther Lake custom desktop running Linux, serving as the la
 
 ## On the tailnet (devices)
 
-- **camel** — 100.103.20.81 (`camel.tailbcc578.ts.net`), tag:lab — local LLM serving
-- **donkey** — 100.120.61.26 (`donkey.tailbcc578.ts.net`), tag:lab — local LLM serving
+- **camel** — 100.103.20.81 (`camel.tailbcc578.ts.net`), tag:lab — local LLM serving (llama-server on port 8080)
+- **donkey** — 100.113.252.80 (`donkey.tailbcc578.ts.net`), tag:lab — RPC worker (ggml-rpc-server on port 50052)
 - **grizzly** — 100.125.126.125 (`grizzly.tailbcc578.ts.net`), tag:lab — Hermes Agent control plane
 
 ## Hermes Agent
