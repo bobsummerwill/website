@@ -37,7 +37,7 @@ TODO – Version-control this document in git, and then anchor the hash on ETC m
 
   * Co-Founder and CTO of [Varro Technologies](http://varro.tech) as of April 2018 
     * Clients: 
-      * Contract with ETC Cooperative from January 2019 ([announcement](https://medium.com/ethereum-classic/welcome-bob-summerwill-to-the-etc-cooperative-baf16c85203)).
+      * Contract with ETC Cooperative from January 2019 ([announcement](https://web.archive.org/web/20190801100829/https://medium.com/ethereum-classic/welcome-bob-summerwill-to-the-etc-cooperative-baf16c85203)).
       * Contract with [Quantfury](https://quantfury.com) from June 2018 to December 2018 ([announcement](https://twitter.com/quantfury/status/1011648114845933568)).
     * History of Varro Technologies: 
       * Company founded by [Alison Alexis](https://www.linkedin.com/in/alison-alexis-ca/) and [Marc Bellefeuille](https://www.linkedin.com/in/marc-bellefeuille-mba-cfa-frm-cfp-23876816/) in Toronto, Ontario in February 2018, with 50/50 share split and just the two directors.
