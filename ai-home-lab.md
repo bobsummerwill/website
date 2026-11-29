@@ -4,27 +4,46 @@ title: "AI Home Lab"
 permalink: /ai-home-lab/
 ---
 
-**The lab is currently empty.** Shadowfax and Zebra were both sold on 13 November 2026, after 3 days on the market each. The private tailnet remains in place for the family's laptops, phones and desktops, but there is no longer any AI hardware in the lab. This page is retained as a record of what ran here.
+The lab is now run by **camel** and **donkey**, a pair of AMD Strix Halo workstations serving local models over the private tailnet. Shadowfax and Zebra were both sold on 13 November 2026, after 3 days on the market each; their details are retained below as historical records.
+
+<img src="{{ '/assets/images/home-ai-lab.jpg' | relative_url }}" alt="The AI home lab: camel and donkey workstations" style="width:100%;max-width:100%;border-radius:8px;margin-bottom:1rem;" />
 
 <video controls preload="metadata" style="width:100%;max-width:100%;border-radius:8px;">
   <source src="{{ '/assets/images/home-ai-lab-video.mp4' | relative_url }}" type="video/mp4">
   Your browser does not support the video tag.
 </video>
 
-## Fleet (historical)
+## Fleet
 
-| | **Shadowfax** | **Zebra** |
-|---|---|---|
-| Status | **Sold** — 3 days on market | **Sold** — 3 days on market |
-| Sale price | C$8,500 incl. NVLink (≈ US$6,000) | C$3,500 (≈ US$2,500) |
-| Role | GPU serving and orchestration | Local model serving and RPC |
-| Machine | Custom desktop | Mac mini (Mac16,11) |
-| CPU | AMD Ryzen 9 9950X3D, 16C/32T, up to 5.76 GHz, 128 MB L3 | Apple M4 Pro, 14 cores (10 performance + 4 efficiency) |
-| GPU | 2 x NVIDIA GeForce RTX 3090, 24 GB each, NVLink-bridged | Apple M4 Pro, 20-core GPU, Metal 4 |
-| Memory | 64 GB DDR5 | 64 GB unified |
-| Storage | WD_BLACK SN850X 4 TB NVMe | 1 TB Apple SSD (AP1024Z) |
-| Networking | 10 GbE, 2.5 GbE, 5 GbE, Wi-Fi 7, Thunderbolt 3 | 10 GbE, Wi-Fi 6E, 3 x Thunderbolt 5 |
-| Operating system | Ubuntu 24.04.5 LTS (kernel 7.0.0-38) | macOS 27.0.1 |
+| | **camel** | **donkey** | **Shadowfax** | **Zebra** |
+|---|---|---|---|---|
+| Status | **Active** | **Active** | **Sold** — 3 days on market | **Sold** — 3 days on market |
+| Role | Local LLM serving (llama.cpp), RPC worker | Local LLM serving (llama.cpp), RPC worker | GPU serving and orchestration | Local model serving and RPC |
+| Machine | AMD Strix Halo workstation | AMD Strix Halo workstation | Custom desktop | Mac mini (Mac16,11) |
+| CPU | AMD Strix Halo (gfx1151) | AMD Strix Halo (gfx1151) | AMD Ryzen 9 9950X3D, 16C/32T, up to 5.76 GHz, 128 MB L3 | Apple M4 Pro, 14 cores (10 performance + 4 efficiency) |
+| GPU | AMD integrated (RDNA 3.5), amdgpu | AMD integrated (RDNA 3.5), amdgpu | 2 x NVIDIA GeForce RTX 3090, 24 GB each, NVLink-bridged | Apple M4 Pro, 20-core GPU, Metal 4 |
+| Memory | Unified (shared with GPU) | Unified (shared with GPU) | 64 GB DDR5 | 64 GB unified |
+| Storage | NVMe | NVMe | WD_BLACK SN850X 4 TB NVMe | 1 TB Apple SSD (AP1024Z) |
+| Networking | 10 GbE | 10 GbE | 10 GbE, 2.5 GbE, 5 GbE, Wi-Fi 7, Thunderbolt 3 | 10 GbE, Wi-Fi 6E, 3 x Thunderbolt 5 |
+| Operating system | Linux, amdgpu + ROCm 10.2 | Linux, amdgpu + ROCm 10.2 | Ubuntu 24.04.5 LTS (kernel 7.0.0-38) | macOS 27.0.1 |
+
+## camel
+
+camel is an AMD Strix Halo (gfx1151) workstation running Linux with the amdgpu kernel driver and a hand-installed ROCm 10.2 userspace at `/home/camel/opt/rocm-10.2`. It is a member of the `render` and `video` groups for GPU access, and runs the llama.cpp `llama-server` that exposes an OpenAI-compatible endpoint on the tailnet.
+
+### Serving stack
+
+- **llama.cpp `llama-server`** serves **deepseek-v4.1-flash** on port `8080` at `http://100.103.20.81:8080/v1`, live-verified end-to-end (~11–25 s round-trip for transcript cleanup).
+- camel joins donkey as an RPC worker when a model needs more memory than either machine has alone.
+
+## donkey
+
+donkey is a second AMD Strix Halo (gfx1151) workstation with the same configuration as camel: Linux, amdgpu, ROCm 10.2 at `/home/camel/opt/rocm-10.2`, and membership in the `render` and `video` groups. It serves as a second local-LLM host and RPC worker alongside camel.
+
+### Serving stack
+
+- **llama.cpp `llama-server`** on port `8080`, mirroring camel's endpoint for redundancy and load sharing.
+- donkey joins camel as an RPC worker for models that exceed a single machine's memory.
 
 ## Shadowfax (sold)
 
@@ -81,13 +100,16 @@ Measured 12 November 2026 with `smartctl` and `macmon`:
 - **Thermals:** macOS never recorded a thermal or performance warning. Idle temperatures were about 38 °C CPU and 35 °C GPU. Under a 45-second sustained full-GPU inference load, the GPU stayed at 100% utilisation and its maximum clock (1576–1578 MHz) throughout — no throttling. Peak temperatures were 70.8 °C CPU and 89.2 °C GPU, with package power averaging 72 W (peak 77 W).
 - **Stability:** no kernel panics in the last 30 days of system logs, no panic reports on disk, and 15 days of uptime at check time.
 
-## On the tailnet (historical)
+## On the tailnet
 
-- [Tailscale](https://tailscale.com) provided the private mesh, MagicDNS names and ACL-based SSH access.
-- While the lab was running, the OpenAI-compatible endpoints were:
+- [Tailscale](https://tailscale.com) provides the private mesh, MagicDNS names and ACL-based SSH access.
+- Current OpenAI-compatible endpoints:
+  - `http://camel:18080/v1` — deepseek-v4.1-flash, via llama.cpp `llama-server` (100.103.20.81:8080)
+  - `http://donkey:18080/v1` — deepseek-v4.1-flash, via llama.cpp `llama-server`
+- Access is per-device through Tailscale ACLs; no ports are forwarded to the internet.
+- While Shadowfax and Zebra were running, their endpoints were:
   - `http://shadowfax:18080/v1` — Qwen3.8-27B, through the inference-only proxy
   - `http://zebra:18080/v1` — Gemma-4-31B
-- Access was per-device through Tailscale ACLs; no ports were forwarded to the internet.
 - With both machines sold, the `shadowfax` and `zebra` endpoints are gone. The tailnet itself remains in use for the family's laptops, phones and desktops.
 
 ## Hermes Agent (historical)
@@ -100,4 +122,4 @@ Most of the useful behavior here came from custom skills the agent wrote for thi
 
 ---
 
-*Last updated 2026-11-13. The lab is currently empty; hardware and software details are retained as historical records.*
+*Last updated 2026-11-29. camel and donkey are the active lab; Shadowfax and Zebra hardware and software details are retained as historical records.*
