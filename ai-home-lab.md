@@ -153,6 +153,12 @@ grizzly is an Intel Panther Lake custom desktop running Linux, serving as the la
   - `http://zebra:18080/v1` — Gemma-4-31B
 - With both machines sold, the `shadowfax` and `zebra` endpoints are gone. The tailnet itself remains in use for the family's laptops, phones and desktops.
 
+## On the tailnet (devices)
+
+- **camel** — 100.103.20.81 (`camel.tailbcc578.ts.net`), tag:lab — local LLM serving
+- **donkey** — 100.120.61.26 (`donkey.tailbcc578.ts.net`), tag:lab — local LLM serving
+- **grizzly** — 100.125.126.125 (`grizzly.tailbcc578.ts.net`), tag:lab — Hermes Agent control plane
+
 ## Hermes Agent
 
 Hermes Agent is the control plane for the lab: one gateway process connects the chat interfaces, model endpoints, tools, skills, memory and scheduled jobs. It runs on **grizzly** as `hermes-gateway.service`, started at boot, restarted on failure, and keeps its state under `~/.hermes`.
