@@ -4,7 +4,7 @@ title: "AI Home Lab"
 permalink: /ai-home-lab/
 ---
 
-The lab is now run by **camel**, **donkey** and **grizzly** serving local models over the private tailnet. Shadowfax and Zebra were both sold on 13 November 2026, after 3 days on the market each; their details are retained below as historical records.
+The lab is now run by **camel**, **donkey** and **grizzly** serving local models over the private tailnet. shadowfax and zebra were both sold on 13 November 2026, after 3 days on the market each; their details are retained below as historical records.
 
 <img src="{{ '/assets/images/home-ai-lab.jpg' | relative_url }}" alt="The AI home lab: camel and donkey workstations" style="width:100%;max-width:100%;border-radius:8px;margin-bottom:1rem;" />
 
@@ -15,7 +15,7 @@ The lab is now run by **camel**, **donkey** and **grizzly** serving local models
 
 ## Fleet
 
-| | **camel** | **donkey** | **grizzly** | **Shadowfax** | **Zebra** |
+| | **camel** | **donkey** | **grizzly** | **shadowfax** | **zebra** |
 |---|---|---|---|---|---|
 | Status | **Active** | **Active** | **Active** | **Sold** — 3 days on market | **Sold** — 3 days on market |
 | Role | Local LLM serving (llama.cpp), RPC worker | Local LLM serving (llama.cpp), RPC worker | Hermes Agent control plane, orchestration | GPU serving and orchestration | Local model serving and RPC |
@@ -61,9 +61,9 @@ grizzly is an Intel Panther Lake custom desktop running Linux. It is powered by 
 
 - **Hermes Agent** — the lab's control plane runs here as `hermes-gateway.service`, started at boot, restarted on failure, and keeping its state under `~/.hermes`. Hermes connects the chat interfaces, model endpoints, tools, skills, memory and scheduled jobs, and coordinates work across camel and donkey.
 
-## Shadowfax (sold)
+## shadowfax (sold)
 
-Shadowfax was a custom AMD desktop with two RTX 3090s joined by NVLink. It ran the large-model serving stack and the Hermes Agent gateway. It was listed at **US$5,100** (≈ C$7,200) on 10 November 2026 and sold with the EVGA 4-slot NVLink bridge for **C$8,500** (≈ US$6,000) on 13 November 2026 — **3 days on the market**. The bridge had been listed separately at US$1,000 and sold with the machine, also after 3 days. The [SOLD listing](/2026/11/10/shadowfax-dual-rtx-3090-workstation-for-sale/) has the full specifications and photos.
+shadowfax was a custom AMD desktop with two RTX 3090s joined by NVLink. It ran the large-model serving stack and the Hermes Agent gateway. It was listed at **US$5,100** (≈ C$7,200) on 10 November 2026 and sold with the EVGA 4-slot NVLink bridge for **C$8,500** (≈ US$6,000) on 13 November 2026 — **3 days on the market**. The bridge had been listed separately at US$1,000 and sold with the machine, also after 3 days. The [SOLD listing](/2026/11/10/shadowfax-dual-rtx-3090-workstation-for-sale/) has the full specifications and photos.
 
 ### Hardware
 
@@ -87,9 +87,9 @@ Shadowfax was a custom AMD desktop with two RTX 3090s joined by NVLink. It ran t
 - The model backend was bound to `127.0.0.1:18083`; an inference-only proxy exposed port `18080` on the tailnet.
 - **DeepSeek-V4-Flash-REAP** — a 132-expert FP8 mixture-of-experts (6 active experts, 43 layers, 1M-token maximum context) with 79 GB of local weights — ran through the [Colibri](https://github.com/bobsummerwill/colibri) runtime.
 
-## Zebra (sold)
+## zebra (sold)
 
-Zebra was a Mac mini with an M4 Pro, 64 GB of unified memory and 10 Gigabit Ethernet. It served local models and could act as an RPC worker. It had been left running for long stretches, but in practice it saw light, occasional use rather than a constant workload. It was listed at **US$2,500** (≈ C$3,500) on 10 November 2026 and sold for **C$3,500** (≈ US$2,500) on 13 November 2026 — **3 days on the market**. The [SOLD listing](/2026/11/10/zebra-mac-mini-m4-pro-for-sale/) has the full specifications and photos.
+zebra was a Mac mini with an M4 Pro, 64 GB of unified memory and 10 Gigabit Ethernet. It served local models and could act as an RPC worker. It had been left running for long stretches, but in practice it saw light, occasional use rather than a constant workload. It was listed at **US$2,500** (≈ C$3,500) on 10 November 2026 and sold for **C$3,500** (≈ US$2,500) on 13 November 2026 — **3 days on the market**. The [SOLD listing](/2026/11/10/zebra-mac-mini-m4-pro-for-sale/) has the full specifications and photos.
 
 ### Hardware
 
@@ -106,7 +106,7 @@ Zebra was a Mac mini with an M4 Pro, 64 GB of unified memory and 10 Gigabit Ethe
 - **llama.cpp 0.6.0-dev** (build 132, commit `42c787e`, Metal) served **Gemma-4-31B-it Q4_K_M** (17 GB) on demand.
 - The server ran 999 GPU layers with flash attention, batch 1024 / ubatch 512, a **131,072-token context** and the alias `gemma-4-31b` on port `18080`, managed by the `com.zebra.llama-gemma` LaunchAgent so it was available after a reboot.
 - The local model cache also carried Qwen3.8-27B and Qwen3-30B-A3B Q4_K_M.
-- Zebra could join Shadowfax as an RPC worker when a model needed more memory than either machine had alone.
+- zebra could join shadowfax as an RPC worker when a model needed more memory than either machine had alone.
 
 ### Health
 
@@ -124,7 +124,7 @@ Measured 12 November 2026 with `smartctl` and `macmon`:
   - `http://donkey:18080/v1` — deepseek-v4.1-flash, via llama.cpp `llama-server`
 - Hermes Agent (`hermes-gateway.service`) runs on **grizzly** as the lab's control plane, coordinating chat interfaces, model endpoints, tools, skills, memory and scheduled jobs across camel and donkey.
 - Access is per-device through Tailscale ACLs; no ports are forwarded to the internet.
-- While Shadowfax and Zebra were running, their endpoints were:
+- While shadowfax and zebra were running, their endpoints were:
   - `http://shadowfax:18080/v1` — Qwen3.8-27B, through the inference-only proxy
   - `http://zebra:18080/v1` — Gemma-4-31B
 - With both machines sold, the `shadowfax` and `zebra` endpoints are gone. The tailnet itself remains in use for the family's laptops, phones and desktops.
@@ -139,4 +139,4 @@ Most of the useful behavior here came from custom skills the agent wrote for thi
 
 ---
 
-*Last updated 2026-11-29. camel, donkey and grizzly are the active lab; Shadowfax and Zebra hardware and software details are retained as historical records.*
+*Last updated 2026-11-29. camel, donkey and grizzly are the active lab; shadowfax and zebra hardware and software details are retained as historical records.*
