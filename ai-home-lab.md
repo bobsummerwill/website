@@ -7,12 +7,18 @@ featured_image: /assets/images/home-ai-lab.jpg
 
 The lab is now run by **camel**, **donkey** and **grizzly** over the private tailnet. **shadowfax** and **zebra** were both sold in November 2026; their details are retained below as historical records.
 
-<img src="{{ '/assets/images/home-ai-lab.jpg' | relative_url }}" alt="The AI home lab: camel and donkey workstations" style="width:100%;max-width:100%;border-radius:8px;margin-bottom:1rem;" />
+<figure>
+  <img src="{{ '/assets/images/home-ai-lab.jpg' | relative_url }}" alt="The AI home lab: camel and donkey workstations" style="width:100%;max-width:100%;border-radius:8px;" />
+  <figcaption>camel and donkey</figcaption>
+</figure>
 
-<video controls preload="metadata" style="width:100%;max-width:100%;border-radius:8px;">
-  <source src="{{ '/assets/images/home-ai-lab-video.mp4' | relative_url }}" type="video/mp4">
-  Your browser does not support the video tag.
-</video>
+<figure>
+  <video controls preload="metadata" style="width:100%;max-width:100%;border-radius:8px;">
+    <source src="{{ '/assets/images/home-ai-lab-video.mp4' | relative_url }}" type="video/mp4">
+    Your browser does not support the video tag.
+  </video>
+  <figcaption>shadowfax and zebra</figcaption>
+</figure>
 
 ## camel
 
