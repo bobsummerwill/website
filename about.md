@@ -13,8 +13,7 @@ He is now looking for his next role: leading an engineering team, Vancouver, BC 
 ## Now
 
 - [The Early Days of Ethereum](https://earlydaysofeth.org), a history project he runs for fun: an oral-history archive of the project's founding era, with fourteen long-form [conversations](https://earlydaysofeth.org/conversations) so far, profiles of more than 180 people, and a timeline from 2013 onwards, all CC BY-SA.
-- A [home AI lab](/ai-home-lab/) serving every family device over a private [Tailscale](https://tailscale.com) network: an Ubuntu workstation with two RTX 3090s and a Mac mini M4 run local models, with [Hermes Agent](https://github.com/NousResearch/hermes-agent) tying it together. There is always some new model or tool being tried out.
-- Next up: [Ethereum Cypherpunk Congress 3](https://congress.web3privacy.info) and [DEVCON8](https://devcon.org/en/) in Mumbai, November 2026. Past and upcoming talks are on the [schedule](/schedule/) page.
+- A [home AI lab](/ai-home-lab/) serving every family device over a private [Tailscale](https://tailscale.com) network: two Linux Minisforum MS-S1 Max mini PCs (128 GB unified memory each) run local models, with [Hermes Agent](https://github.com/NousResearch/hermes-agent) tying it together. There is always some new model or tool being tried out.
 
 ## Prior Lives
 
