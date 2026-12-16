@@ -3,13 +3,11 @@ layout: page
 title: "Joining RootstockLabs as CTO"
 permalink: /rootstock/
 featured_image: /assets/rootstock/rootstock-team.jpg
-excerpt: "Draft announcement of my appointment as CTO of RootstockLabs."
+excerpt: "Announcement of my appointment as CTO of RootstockLabs, from 1st December 2026."
 sitemap: false
 ---
 
 <style>
-.draft-banner { background: #f7f7f7; border-left: 4px solid #1F3A5F; padding: 1em 1.25em; margin: 0 0 2em; }
-.draft-banner p:last-child { margin-bottom: 0; }
 .rootstock-hero { margin: 0 0 2em; }
 .rootstock-hero img { width: 100%; height: auto; border: 1px solid #eee; border-radius: 4px; display: block; }
 .rootstock-hero figcaption { font-size: 1.3rem; line-height: 1.5; color: #666; margin-top: 0.6em; }
@@ -21,16 +19,24 @@ sitemap: false
 .rootstock-gallery figcaption { font-size: 1.3rem; line-height: 1.5; color: #666; margin-top: 0.5em; }
 </style>
 
-<div class="draft-banner">
-<p><strong>Draft in progress</strong> — unlisted staging page for Monday's announcement of my appointment as CTO of RootstockLabs.</p>
-</div>
+<p><strong>I am delighted to announce that I have joined <a href="https://www.rootstocklabs.com/" target="_blank" rel="noopener">Rootstock Labs</a> as CTO as of 1st December 2026.</strong></p>
 
 <figure class="rootstock-hero">
   <a href="/assets/rootstock/rootstock-team.jpg" target="_blank" rel="noopener"><img src="/assets/rootstock/rootstock-team.jpg" alt="RootstockLabs leadership team — left to right: Bob Summerwill, Dary McGovern, Diego Gutierrez Zaldivar, Matthias Rosenthal, Tim Paymans, Adrian Eidelman, Mariel Salas Bort, Djoeri Timessen"></a>
   <figcaption>Left to right: <a href="https://www.linkedin.com/in/bobsummerwill/" target="_blank" rel="noopener">Bob Summerwill</a> (CTO), <a href="https://www.linkedin.com/in/darymcgovern/" target="_blank" rel="noopener">Dary McGovern</a> (COO), <a href="https://www.linkedin.com/in/diegogutierrezzaldivar/" target="_blank" rel="noopener">Diego Gutierrez Zaldivar</a> (Co-Founder and CEO), <a href="https://www.linkedin.com/in/matthias-rosenthal/" target="_blank" rel="noopener">Matthias Rosenthal</a> (CFO), <a href="https://www.linkedin.com/in/timfp/" target="_blank" rel="noopener">Tim Paymans</a> (Chief Product Officer), <a href="https://www.linkedin.com/in/aeidelman/" target="_blank" rel="noopener">Adrian Eidelman</a> (Co-Founder and Product Director), <a href="https://www.linkedin.com/in/marielsalasbort/" target="_blank" rel="noopener">Mariel Salas Bort</a> (Chief People Officer), <a href="https://www.linkedin.com/in/djoeri/" target="_blank" rel="noopener">Djoeri Timessen</a> (MD).</figcaption>
 </figure>
 
-*Announcement text to follow.*
+I have been a friend of Rootstock for many, many years. I first met Diego and Sergio in 2018 and 2019, and we have been pursuing very parallel paths through the years with [Ethereum Classic](https://ethereumclassic.org/) and [Rootstock](https://rootstock.io/).
+
+I was really delighted when Sergio agreed to be a keynote speaker at [POW Summit 2024](https://powsummit.com/) which I organized in Frankfurt two years back. My work at the [ETC Cooperative](https://etccooperative.org/) was coming to an end and I was seriously interested in opportunities at Rootstock, but things did not quite come together.
+
+I met with Diego again at [Devconnect](https://devconnect.org/) in Buenos Aires in November 2025, just as he announced his return to the CEO role at Rootstock Labs, but it was only in November of this year where the stars finally aligned, with me being available and Rootstock Labs looking for a CTO.
+
+I spent last week in Buenos Aires for a management retreat, and also spending time with some of my new Rootie teammates. It was a wonderful time.
+
+I am so excited at this new challenge. We have a lot planned. I can say no more right now other than to reiterate how excited I am to finally be a Rootie. It's going to be quite the year in 2027. Stay tuned.
+
+And get ready for the [Cardamom hard fork](https://rootstock.io/blog/introducing-cardamom-10-0-0/)!
 
 ## Photos
 
