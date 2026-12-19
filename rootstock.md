@@ -43,7 +43,7 @@ I have been a friend of Rootstock for many, many years. I first met [Diego](http
 
 <figure class="rootstock-single">
   <a href="/assets/rootstock/bob-and-sergio.jpg" target="_blank" rel="noopener"><img src="/assets/rootstock/bob-and-sergio.jpg" alt="Pablo Yabo, Bob, Sergio Lerner and Diego López León at DEVCON5 in Osaka, October 2019" loading="lazy"></a>
-  <figcaption><a href="https://www.linkedin.com/in/pabloyabo/" target="_blank" rel="noopener">Pablo Yabo</a>, Bob, <a href="https://www.linkedin.com/in/selerner/" target="_blank" rel="noopener">Sergio</a> and <a href="https://www.linkedin.com/in/dlopezleon/" target="_blank" rel="noopener">Diego LL</a> at DEVCON5 in Osaka, October 2019</figcaption>
+  <figcaption><a href="https://www.linkedin.com/in/pabloyabo/" target="_blank" rel="noopener">Pablo Yabo</a>, <a href="https://www.linkedin.com/in/bobsummerwill/" target="_blank" rel="noopener">Bob</a>, <a href="https://www.linkedin.com/in/selerner/" target="_blank" rel="noopener">Sergio</a> and <a href="https://www.linkedin.com/in/dlopezleon/" target="_blank" rel="noopener">Diego López León</a> at DEVCON5 in Osaka, October 2019</figcaption>
 </figure>
 
 I was really delighted when [Sergio](https://www.linkedin.com/in/selerner/) agreed to be a keynote speaker at [POW Summit 2024](https://powsummit.com/) which I organized in Frankfurt two years back. My work at the [ETC Cooperative](https://etccooperative.org/) was coming to an end and I was seriously interested in opportunities at Rootstock, but things did not quite come together.
@@ -101,7 +101,7 @@ And get ready for the [Cardamom hard fork](https://rootstock.io/blog/introducing
     <figcaption>Waterside lunch with <a href="https://www.linkedin.com/in/andreanavia/" target="_blank" rel="noopener">Andrea Navia</a></figcaption>
   </figure>
   <figure>
-    <a href="/assets/rootstock/bob-diego-ll-pablo.jpg" target="_blank" rel="noopener"><img src="/assets/rootstock/bob-diego-ll-pablo.jpg" alt="Bob, Diego LL of Classix and Pablo Chiavarino" loading="lazy"></a>
-    <figcaption><a href="https://www.linkedin.com/in/bobsummerwill/" target="_blank" rel="noopener">Bob</a>, <a href="https://www.linkedin.com/in/dlopezleon/" target="_blank" rel="noopener">Diego LL</a> of <a href="https://classix.dev/" target="_blank" rel="noopener">Classix</a> and <a href="https://www.linkedin.com/in/chiavarinopablo/" target="_blank" rel="noopener">Pablo Chiavarino</a></figcaption>
+    <a href="/assets/rootstock/bob-diego-ll-pablo.jpg" target="_blank" rel="noopener"><img src="/assets/rootstock/bob-diego-ll-pablo.jpg" alt="Bob, Diego López León of Classix and Pablo Chiavarino" loading="lazy"></a>
+    <figcaption><a href="https://www.linkedin.com/in/bobsummerwill/" target="_blank" rel="noopener">Bob</a>, <a href="https://www.linkedin.com/in/dlopezleon/" target="_blank" rel="noopener">Diego López León</a> of <a href="https://classix.dev/" target="_blank" rel="noopener">Classix</a> and <a href="https://www.linkedin.com/in/chiavarinopablo/" target="_blank" rel="noopener">Pablo Chiavarino</a></figcaption>
   </figure>
 </div>
