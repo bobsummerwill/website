@@ -56,7 +56,7 @@ I am so excited at this new challenge. We have a lot planned. I can say no more 
 
 And get ready for the [Cardamom hard fork](https://rootstock.io/blog/introducing-cardamom-10-0-0/)!
 
-## Photos
+## Photos from Buenos Aires
 
 <div class="rootstock-gallery">
   <figure>
