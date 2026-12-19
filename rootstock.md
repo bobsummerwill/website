@@ -36,7 +36,7 @@ sitemap: false
 
 [Rootstock Labs](https://www.rootstocklabs.com/) describes its mission as "making Bitcoin work for everyone": building infrastructure for Bitcoin-secured financial applications, and working with developers, fintechs and institutions to bring payments, savings, borrowing, investment and cross-border use cases to market — the foundations of onchain capital markets secured by Bitcoin.
 
-I have been a friend of Rootstock for many, many years. I first met Diego and Sergio in 2018/2019, and we have been pursuing very parallel paths through the years with [Ethereum Classic](https://ethereumclassic.org/) and [Rootstock](https://rootstock.io/).
+I have been a friend of Rootstock for many, many years. I first met Diego and Sergio in 2018-2019, and we have been pursuing very parallel paths through the years with [Ethereum Classic](https://ethereumclassic.org/) and [Rootstock](https://rootstock.io/).
 
 I was really delighted when Sergio agreed to be a keynote speaker at [POW Summit 2024](https://powsummit.com/) which I organized in Frankfurt two years back. My work at the [ETC Cooperative](https://etccooperative.org/) was coming to an end and I was seriously interested in opportunities at Rootstock, but things did not quite come together.
 
