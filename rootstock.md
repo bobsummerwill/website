@@ -8,6 +8,8 @@ sitemap: false
 ---
 
 <style>
+.announcement-banner { background: #f7f7f7; border-left: 4px solid #1F3A5F; padding: 1em 1.25em; margin: 0 0 2em; }
+.announcement-banner p:last-child { margin-bottom: 0; }
 .rootstock-hero { margin: 0 0 2em; }
 .rootstock-hero img { width: 100%; height: auto; border: 1px solid #eee; border-radius: 4px; display: block; }
 .rootstock-hero figcaption { font-size: 1.3rem; line-height: 1.5; color: #666; margin-top: 0.6em; }
@@ -19,7 +21,9 @@ sitemap: false
 .rootstock-gallery figcaption { font-size: 1.3rem; line-height: 1.5; color: #666; margin-top: 0.5em; }
 </style>
 
-<p><strong>I am delighted to announce that I have joined <a href="https://www.rootstocklabs.com/" target="_blank" rel="noopener">Rootstock Labs</a> as CTO as of 1st December 2026.</strong></p>
+<div class="announcement-banner">
+<p><strong>I joined <a href="https://www.rootstocklabs.com/" target="_blank" rel="noopener">Rootstock Labs</a> as CTO earlier this month.</strong></p>
+</div>
 
 <figure class="rootstock-hero">
   <a href="/assets/rootstock/rootstock-team.jpg" target="_blank" rel="noopener"><img src="/assets/rootstock/rootstock-team.jpg" alt="RootstockLabs leadership team — left to right: Bob Summerwill, Dary McGovern, Diego Gutierrez Zaldivar, Matthias Rosenthal, Tim Paymans, Adrian Eidelman, Mariel Salas Bort, Djoeri Timessen"></a>
