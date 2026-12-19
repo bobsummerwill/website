@@ -38,8 +38,9 @@ camel is a Minisforum MS-S1 Max mini PC running Linux, serving local models over
 
 ### Serving stack
 
-- **llama.cpp `llama-server`** serves **deepseek-v4.1-flash** on port `8080` at `http://100.103.20.81:8080/v1`, live-verified end-to-end (~11–25 s round-trip for transcript cleanup).
-- camel joins donkey as an RPC worker when a model needs more memory than either machine has alone.
+- **Gufo** — the [Gufo](https://github.com/gufo-org/gufo) serving engine (also used by the Exocortex model board) serves **Qwen3.8-Flash-Next UD-Q4_K_XL with DFlash2 speculative decoding** in a rootless Podman container, 256K context, managed by **llama-swap** on port `8080` at `http://100.103.20.81:8080/v1`. llama-swap swaps between on-demand lanes (Gufo Qwen3.8-Flash-Next, Qwen4-35B, DeepSeek-V4.1-Flash, Crucible and Halogen engines) on a single shared GPU.
+- **Multi-rail TP=2 with donkey** — camel and donkey run a tensor-parallel pair over **two RoCE v2 links** (dual E810-XXVDA2 2×25 GbE SFP28 DAC), striping one TP=2 link across both rails. Measured: prefill **2,205.8 tok/s** on a 65,661-token prompt (**+16.1%** over single-rail), decode ~62–63 tok/s (unchanged, GPU-bound). A ~10-hour production soak carried 310+ requests with zero failures.
+- camel joins donkey as an RPC worker (llama.cpp RPC2 over the dual rails) when a model needs more memory than either machine has alone — e.g. **DeepSeek-V4.1-Flash-1214** at 4.4–7.5 tok/s streamed.
 
 ## donkey
 
@@ -59,7 +60,8 @@ donkey is a second Minisforum MS-S1 Max mini PC running Linux, providing RPC wor
 
 ### Serving stack
 
-- **ggml-rpc-server** on port `50052`, providing RPC worker capacity to camel's llama-server for speculative decoding and distributed inference.
+- **ggml-rpc-server** on ports `50052`/`50053` (one per 25 GbE rail), providing RPC worker capacity for streamed MoE models.
+- **Gufo TP=2 rank 1** — the second half of the multi-rail tensor-parallel pair with camel, serving its shard of **Qwen3.8-Flash-Next UD-Q4_K_XL + DFlash2** at 256K context over the twin RoCE links (rails=2 verified on both ranks post-recovery).
 - donkey joins camel as an RPC worker for models that exceed a single machine's memory.
 
 ## grizzly
@@ -147,4 +149,4 @@ Historical shadowfax-era skills (llama-cpp-shadowfax, shadowfax-serving-stack, s
 
 ---
 
-*Last updated 2026-11-29. camel, donkey and grizzly are the active lab; shadowfax and zebra hardware and software details are retained as historical records.*
+*Last updated 2026-12-19. camel, donkey and grizzly are the active lab; shadowfax and zebra hardware and software details are retained as historical records.*
