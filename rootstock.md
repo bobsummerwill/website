@@ -22,7 +22,7 @@ sitemap: false
 </style>
 
 <div class="announcement-banner">
-<p><strong>I joined <a href="https://www.rootstocklabs.com/" target="_blank" rel="noopener">Rootstock Labs</a> as CTO earlier this month.</strong></p>
+<p><strong>I am delighted to announce that I joined <a href="https://www.rootstocklabs.com/" target="_blank" rel="noopener">Rootstock Labs</a> as CTO earlier this month.</strong></p>
 </div>
 
 <figure class="rootstock-hero">
