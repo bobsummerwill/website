@@ -11,7 +11,7 @@ sitemap: false
 .announcement-banner { background: #f7f7f7; border-left: 4px solid #1F3A5F; padding: 1em 1.25em; margin: 0 0 2em; }
 .announcement-banner p:last-child { margin-bottom: 0; }
 .rootstock-single { margin: 0 0 2em; }
-.rootstock-single img { width: 100%; max-width: 640px; height: auto; border: 1px solid #eee; border-radius: 4px; display: block; }
+.rootstock-single img { width: 100%; max-width: 420px; height: auto; border: 1px solid #eee; border-radius: 4px; display: block; }
 .rootstock-single figcaption { font-size: 1.3rem; line-height: 1.5; color: #666; margin-top: 0.5em; }
 .rootstock-hero { margin: 0 0 2em; }
 .rootstock-hero img { width: 100%; height: auto; border: 1px solid #eee; border-radius: 4px; display: block; }
@@ -49,6 +49,11 @@ I have been a friend of Rootstock for many, many years. I first met Diego and Se
 I was really delighted when Sergio agreed to be a keynote speaker at [POW Summit 2024](https://powsummit.com/) which I organized in Frankfurt two years back. My work at the [ETC Cooperative](https://etccooperative.org/) was coming to an end and I was seriously interested in opportunities at Rootstock, but things did not quite come together.
 
 I met with Diego again at [Devconnect](https://devconnect.org/) in Buenos Aires in November 2025, just as he [announced his return](https://x.com/BobSummerwill/status/1991671136762098047) to the CEO role at Rootstock Labs, but it was only in November of this year where the stars finally aligned, with me being available and Rootstock Labs looking for a CTO.
+
+<figure class="rootstock-single">
+  <a href="/assets/rootstock/bob-and-diego-devconnect-2025.jpg" target="_blank" rel="noopener"><img src="/assets/rootstock/bob-and-diego-devconnect-2025.jpg" alt="Bob and Diego at Devconnect, Buenos Aires, November 2025" loading="lazy"></a>
+  <figcaption>Bob and Diego, Devconnect, Buenos Aires, November 2025</figcaption>
+</figure>
 
 I spent last week in Buenos Aires for a management retreat, and also spending time with some of my new Rootie teammates. It was a wonderful time.
 
