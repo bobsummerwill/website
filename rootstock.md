@@ -48,7 +48,7 @@ I have been a friend of Rootstock for many, many years. I first met Diego and Se
 
 I was really delighted when Sergio agreed to be a keynote speaker at [POW Summit 2024](https://powsummit.com/) which I organized in Frankfurt two years back. My work at the [ETC Cooperative](https://etccooperative.org/) was coming to an end and I was seriously interested in opportunities at Rootstock, but things did not quite come together.
 
-I met with Diego again at [Devconnect](https://devconnect.org/) in Buenos Aires in November 2025, just as he announced his return to the CEO role at Rootstock Labs ([official announcement](https://x.com/BobSummerwill/status/1991671136762098047)), but it was only in November of this year where the stars finally aligned, with me being available and Rootstock Labs looking for a CTO.
+I met with Diego again at [Devconnect](https://devconnect.org/) in Buenos Aires in November 2025, just as he [announced his return](https://x.com/BobSummerwill/status/1991671136762098047) to the CEO role at Rootstock Labs, but it was only in November of this year where the stars finally aligned, with me being available and Rootstock Labs looking for a CTO.
 
 I spent last week in Buenos Aires for a management retreat, and also spending time with some of my new Rootie teammates. It was a wonderful time.
 
