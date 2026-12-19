@@ -3,7 +3,7 @@ layout: page
 title: "Joining RootstockLabs as CTO"
 permalink: /rootstock/
 featured_image: /assets/rootstock/rootstock-team.jpg
-excerpt: "Announcement of my appointment as CTO of RootstockLabs, from 1st December 2026."
+excerpt: "I am delighted to announce that I joined Rootstock Labs as CTO earlier this month."
 sitemap: false
 ---
 
