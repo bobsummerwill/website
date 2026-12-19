@@ -32,7 +32,7 @@ sitemap: false
 
 ## What is Rootstock?
 
-[Rootstock](https://rootstock.io/) is **Bitcoin's Finance Layer** — the first Bitcoin sidechain, live since 2018. It combines Bitcoin's security and store of value with Ethereum's programmability: EVM-compatible smart contracts, merge-mined with leading Bitcoin miners, and 100% uptime since launch.
+[Rootstock](https://rootstock.io/) is *Bitcoin's Finance Layer* — the first Bitcoin sidechain, live since 2018. It combines Bitcoin's security and store of value with Ethereum's programmability: EVM-compatible smart contracts, merge-mined with leading Bitcoin miners, and 100% uptime since launch.
 
 [Rootstock Labs](https://www.rootstocklabs.com/) describes its mission as "making Bitcoin work for everyone": building infrastructure for Bitcoin-secured financial applications, and working with developers, fintechs and institutions to bring payments, savings, borrowing, investment and cross-border use cases to market — the foundations of onchain capital markets secured by Bitcoin.
 
