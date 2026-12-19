@@ -10,6 +10,9 @@ sitemap: false
 <style>
 .announcement-banner { background: #f7f7f7; border-left: 4px solid #1F3A5F; padding: 1em 1.25em; margin: 0 0 2em; }
 .announcement-banner p:last-child { margin-bottom: 0; }
+.rootstock-single { margin: 0 0 2em; }
+.rootstock-single img { width: 100%; max-width: 640px; height: auto; border: 1px solid #eee; border-radius: 4px; display: block; }
+.rootstock-single figcaption { font-size: 1.3rem; line-height: 1.5; color: #666; margin-top: 0.5em; }
 .rootstock-hero { margin: 0 0 2em; }
 .rootstock-hero img { width: 100%; height: auto; border: 1px solid #eee; border-radius: 4px; display: block; }
 .rootstock-hero figcaption { font-size: 1.3rem; line-height: 1.5; color: #666; margin-top: 0.6em; }
@@ -37,6 +40,11 @@ sitemap: false
 [Rootstock Labs](https://www.rootstocklabs.com/) describes its mission as "making Bitcoin work for everyone": building infrastructure for Bitcoin-secured financial applications, and working with developers, fintechs and institutions to bring payments, savings, borrowing, investment and cross-border use cases to market — the foundations of onchain capital markets secured by Bitcoin.
 
 I have been a friend of Rootstock for many, many years. I first met Diego and Sergio in 2018-2019, and we have been pursuing very parallel paths through the years with [Ethereum Classic](https://ethereumclassic.org/) and [Rootstock](https://rootstock.io/).
+
+<figure class="rootstock-single">
+  <a href="/assets/rootstock/bob-and-sergio.jpg" target="_blank" rel="noopener"><img src="/assets/rootstock/bob-and-sergio.jpg" alt="Bob and Sergio at DEVCON5 in Osaka, October 2019" loading="lazy"></a>
+  <figcaption>Meeting Rooties at DEVCON5 in Osaka, October 2019</figcaption>
+</figure>
 
 I was really delighted when Sergio agreed to be a keynote speaker at [POW Summit 2024](https://powsummit.com/) which I organized in Frankfurt two years back. My work at the [ETC Cooperative](https://etccooperative.org/) was coming to an end and I was seriously interested in opportunities at Rootstock, but things did not quite come together.
 
