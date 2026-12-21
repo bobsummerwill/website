@@ -30,15 +30,15 @@ excerpt: "I am delighted to announce that I joined RootstockLabs as CTO earlier 
 </div>
 
 <figure class="rootstock-hero">
-  <a href="/assets/rootstock/rootstock-team.jpg" target="_blank" rel="noopener"><img src="/assets/rootstock/rootstock-team.jpg" alt="RootstockLabs leadership team — left to right: Bob Summerwill, Dary McGovern, Diego Gutierrez Zaldivar, Matthias Rosenthal, Tim Paymans, Adrian Eidelman, Mariel Salas Bort, Djoeri Timessen"></a>
+  <a href="/assets/rootstock/rootstock-team.jpg" target="_blank" rel="noopener"><img src="/assets/rootstock/rootstock-team.jpg" alt="RootstockLabs leadership team, left to right: Bob Summerwill, Dary McGovern, Diego Gutierrez Zaldivar, Matthias Rosenthal, Tim Paymans, Adrian Eidelman, Mariel Salas Bort, Djoeri Timessen"></a>
   <figcaption>Left to right: <a href="https://www.linkedin.com/in/bobsummerwill/" target="_blank" rel="noopener">Bob Summerwill</a> (CTO), <a href="https://www.linkedin.com/in/darymcgovern/" target="_blank" rel="noopener">Dary McGovern</a> (COO), <a href="https://www.linkedin.com/in/diegogutierrezzaldivar/" target="_blank" rel="noopener">Diego Gutierrez Zaldivar</a> (Co-Founder and CEO), <a href="https://www.linkedin.com/in/matthias-rosenthal/" target="_blank" rel="noopener">Matthias Rosenthal</a> (CFO), <a href="https://www.linkedin.com/in/timfp/" target="_blank" rel="noopener">Tim Paymans</a> (Chief Product Officer), <a href="https://www.linkedin.com/in/aeidelman/" target="_blank" rel="noopener">Adrian Eidelman</a> (Co-Founder and Product Director), <a href="https://www.linkedin.com/in/marielsalasbort/" target="_blank" rel="noopener">Mariel Salas Bort</a> (Chief People Officer), <a href="https://www.linkedin.com/in/djoeri/" target="_blank" rel="noopener">Djoeri Timessen</a> (MD).</figcaption>
 </figure>
 
 ## What is Rootstock?
 
-[Rootstock](https://rootstock.io/) is *Bitcoin's Finance Layer* — the first Bitcoin sidechain, live since 2018. It combines Bitcoin's security and store of value with Ethereum's programmability: EVM-compatible smart contracts, merge-mined with leading Bitcoin miners, and 100% uptime since launch.
+[Rootstock](https://rootstock.io/) is *Bitcoin's Finance Layer*, the first Bitcoin sidechain, live since 2018. It combines Bitcoin's security and store of value with Ethereum's programmability: EVM-compatible smart contracts, merge-mined with leading Bitcoin miners, and 100% uptime since launch.
 
-[RootstockLabs](https://www.rootstocklabs.com/) describes its mission as "making Bitcoin work for everyone": building infrastructure for Bitcoin-secured financial applications, and working with developers, fintechs and institutions to bring payments, savings, borrowing, investment and cross-border use cases to market — the foundations of onchain capital markets secured by Bitcoin.
+[RootstockLabs](https://www.rootstocklabs.com/) describes its mission as "making Bitcoin work for everyone": building infrastructure for Bitcoin-secured financial applications, and working with developers, fintechs and institutions to bring payments, savings, borrowing, investment and cross-border use cases to market, laying the foundations of onchain capital markets secured by Bitcoin.
 
 I have been a friend of [Rootstock](https://rootstock.io/) for many, many years. I first met [Diego](https://www.linkedin.com/in/diegogutierrezzaldivar/) and [Sergio](https://www.linkedin.com/in/selerner/) in 2018-2019, and we have been pursuing very parallel paths through the years with [Ethereum Classic](https://ethereumclassic.org/) and [Rootstock](https://rootstock.io/).
 
