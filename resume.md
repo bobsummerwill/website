@@ -5,9 +5,9 @@ permalink: /resume/
 ---
 
 **Bob Summerwill**  
-Chief Technology Officer, [RootstockLabs](https://www.rootstocklabs.com/)  
+Chief Technology Officer, RootstockLabs  
 Vancouver, BC · [bob@summerwill.net](mailto:bob@summerwill.net) · [linkedin.com/in/bobsummerwill](https://www.linkedin.com/in/bobsummerwill) · [github.com/bobsummerwill](https://github.com/bobsummerwill)  
-**Download: [PDF](/assets/bob-summerwill-resume-2026-10.pdf)**
+**Download: [PDF](/assets/bob-summerwill-resume-2026-12.pdf)**
 
 ---
 
@@ -25,9 +25,9 @@ Thirty years across games, platform engineering and crypto infrastructure: fifte
 
 ## Experience
 
-**[RootstockLabs](https://www.rootstocklabs.com/)**  ·  Chief Technology Officer · Vancouver / remote **· Dec 2026 – present**
+**RootstockLabs**  ·  Chief Technology Officer · Vancouver / remote **· Dec 2026 – present**
 
-Leading engineering and technical direction at [RootstockLabs](https://www.rootstocklabs.com/), building infrastructure for [Rootstock](https://rootstock.io/), Bitcoin's EVM-compatible sidechain.
+Leading engineering and technical direction at RootstockLabs, building infrastructure for Rootstock, Bitcoin's EVM-compatible sidechain.
 
 **BlockApps STRATO**  ·  Head of Ecosystem · Vancouver / Brooklyn **· Jan 2025 – Jul 2026**
 
