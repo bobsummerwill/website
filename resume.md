@@ -5,13 +5,13 @@ permalink: /resume/
 ---
 
 **Bob Summerwill**  
-Software Engineering Leader  
-Vancouver, BC or remote · [bob@summerwill.net](mailto:bob@summerwill.net) · [linkedin.com/in/bobsummerwill](https://www.linkedin.com/in/bobsummerwill) · [github.com/bobsummerwill](https://github.com/bobsummerwill)  
+Chief Technology Officer, [RootstockLabs](https://www.rootstocklabs.com/)  
+Vancouver, BC · [bob@summerwill.net](mailto:bob@summerwill.net) · [linkedin.com/in/bobsummerwill](https://www.linkedin.com/in/bobsummerwill) · [github.com/bobsummerwill](https://github.com/bobsummerwill)  
 **Download: [PDF](/assets/bob-summerwill-resume-2026-10.pdf)**
 
 ---
 
-Thirty years across games, platform engineering and crypto infrastructure: fifteen at Electronic Arts on FIFA, NBA, NHL and the first EA SPORTS UFC; a decade in Ethereum infrastructure and ecosystem leadership, including six years as Executive Director of a nonprofit, line-managing a team of up to ten across engineering, communications, events and finance; and recent hands-on AI-assisted development work. Enjoys mentoring engineers and helping them develop their skills. Looking to lead an engineering team, Vancouver, BC or remote.
+Thirty years across games, platform engineering and crypto infrastructure: fifteen at Electronic Arts on FIFA, NBA, NHL and the first EA SPORTS UFC; a decade in Ethereum infrastructure and ecosystem leadership, including six years as Executive Director of a nonprofit, line-managing a team of up to ten across engineering, communications, events and finance; and recent hands-on AI-assisted development work. Enjoys mentoring engineers and helping them develop their skills.
 
 ## Highlights
 
@@ -24,6 +24,10 @@ Thirty years across games, platform engineering and crypto infrastructure: fifte
 - **AI-assisted development:** In 2025–26 built AI-assisted engineering workflows and an MCP server at BlockApps and helped the team adopt them.
 
 ## Experience
+
+**[RootstockLabs](https://www.rootstocklabs.com/)**  ·  Chief Technology Officer · Vancouver / remote **· Dec 2026 – present**
+
+Leading engineering and technical direction at [RootstockLabs](https://www.rootstocklabs.com/), building infrastructure for [Rootstock](https://rootstock.io/), Bitcoin's EVM-compatible sidechain.
 
 **BlockApps STRATO**  ·  Head of Ecosystem · Vancouver / Brooklyn **· Jan 2025 – Jul 2026**
 
@@ -97,4 +101,4 @@ BSc Computer Science with Artificial Intelligence, University of Leeds, 1996
 
 ---
 
-*Last updated October 2026.*
+*Last updated December 2026.*
