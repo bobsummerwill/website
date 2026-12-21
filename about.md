@@ -8,10 +8,9 @@ permalink: /about/
 
 Bob Summerwill is a software engineering leader, based in Vancouver, BC. He spent fifteen years at [Electronic Arts](https://ea.com), most of it on EA SPORTS titles (FIFA, NBA, NHL and the first EA SPORTS UFC), then a decade in Ethereum infrastructure and ecosystem leadership: core developer on the Ethereum Foundation's C++ client, co-lead architect at the launch of the [Enterprise Ethereum Alliance](https://entethalliance.org), Executive Director of the [ETC Cooperative](https://etccooperative.org/) from 2019 to 2024, and Head of Ecosystem at [BlockApps](https://blockapps.net) in 2025 and 2026, where he drove the [open-source release of STRATO](https://github.com/strato-net/strato-platform).
 
-He is now looking for his next role: leading an engineering team, Vancouver, BC or remote; developing engineers, helping teams work effectively, and staying close to the technical work.  Not sales or marketing. If you are hiring, start with the [résumé](/resume/), then [get in touch](/contact/).
-
 ## Now
 
+- CTO at [RootstockLabs](https://www.rootstocklabs.com/) since [December 2026](/2026/12/21/joining-rootstocklabs-as-cto/), building infrastructure for [Rootstock](https://rootstock.io/), Bitcoin's EVM-compatible sidechain.
 - [The Early Days of Ethereum](https://earlydaysofeth.org), a history project he runs for fun: an oral-history archive of the project's founding era, with fourteen long-form [conversations](https://earlydaysofeth.org/conversations) so far, profiles of more than 180 people, and a timeline from 2013 onwards, all CC BY-SA.
 - A [home AI lab](/ai-home-lab/) serving every family device over a private [Tailscale](https://tailscale.com) network: two Linux Minisforum MS-S1 Max mini PCs (128 GB unified memory each) run local models, with [Hermes Agent](https://github.com/NousResearch/hermes-agent) tying it together. There is always some new model or tool being tried out.
 
