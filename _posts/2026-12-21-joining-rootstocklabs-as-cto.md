@@ -3,8 +3,6 @@ layout: post
 title: "Joining RootstockLabs as CTO"
 date: 2026-12-21 00:01:00 +0000
 author: Bob Summerwill
-redirect_from:
-  - /rootstock/
 featured_image: /assets/rootstock/rootstock-team.jpg
 excerpt: "I am delighted to announce that I joined RootstockLabs as CTO earlier this month."
 ---
