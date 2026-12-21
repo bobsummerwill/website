@@ -1,13 +1,16 @@
 ---
-layout: page
+layout: post
 title: "Joining RootstockLabs as CTO"
-permalink: /rootstock/
+date: 2026-12-21 00:01:00 +0000
+author: Bob Summerwill
+redirect_from:
+  - /rootstock/
 featured_image: /assets/rootstock/rootstock-team.jpg
 excerpt: "I am delighted to announce that I joined RootstockLabs as CTO earlier this month."
-sitemap: false
 ---
 
 <style>
+.post .featured-image { display: none; }
 .announcement-banner { background: #f7f7f7; border-left: 4px solid #1F3A5F; padding: 1em 1.25em; margin: 0 0 2em; }
 .announcement-banner p:last-child { margin-bottom: 0; }
 .rootstock-single { margin: 0 0 2em; }
