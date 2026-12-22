@@ -39,7 +39,7 @@ Ecosystem leadership and AI adoption for STRATO, BlockApps’ Haskell-based, Eth
 
 - Built AI-assisted engineering tools and helped the team adopt them: a multi-agent workflow that triages, fixes and reviews GitHub issues (Claude Code and Codex); Griphook, an MCP server exposing platform operations to AI assistants; and transcription tooling with upstream PRs.
 
-**ETC Cooperative**  ·  Executive Director & Secretary · Vancouver / remote team **· Jan 2019 – Dec 2024**
+**ETC Cooperative**  ·  Executive Director · Vancouver / remote team **· Jan 2019 – Dec 2024**
 
 - Ran the nonprofit that funded and coordinated Ethereum Classic client development: the legal entity, direction and budget (annual expenditure reaching US$1.9M), and line management of all staff, up to ten at peak, across software engineering, website development, marketing and communications, finance, and the production of three conferences; published annual retrospectives and financials from 2020.
 
