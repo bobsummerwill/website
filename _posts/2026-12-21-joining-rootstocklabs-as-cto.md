@@ -14,6 +14,10 @@ excerpt: "I am delighted to announce that I joined RootstockLabs as CTO earlier 
 .rootstock-single { margin: 0 0 2em; }
 .rootstock-single img { width: 100%; max-width: 420px; height: auto; border: 1px solid #eee; border-radius: 4px; display: block; }
 .rootstock-single figcaption { font-size: 1.3rem; line-height: 1.5; color: #666; margin-top: 0.5em; }
+.rootstock-video { margin: 0 0 2em; }
+.rootstock-video-wrap { position: relative; width: 100%; aspect-ratio: 16 / 9; }
+.rootstock-video-wrap iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 1px solid #eee; border-radius: 4px; display: block; }
+.rootstock-video figcaption { font-size: 1.3rem; line-height: 1.5; color: #666; margin-top: 0.5em; }
 .rootstock-hero { margin: 0 0 2em; }
 .rootstock-hero img { width: 100%; height: auto; border: 1px solid #eee; border-radius: 4px; display: block; }
 .rootstock-hero figcaption { font-size: 1.3rem; line-height: 1.5; color: #666; margin-top: 0.6em; }
@@ -48,6 +52,13 @@ I have been a friend of [Rootstock](https://rootstock.io/) for many, many years.
 </figure>
 
 I was really delighted when [Sergio](https://www.linkedin.com/in/selerner/) agreed to be a keynote speaker at [POW Summit 2024](https://powsummit.com/) which I organized in Frankfurt two years back. My work at the [ETC Cooperative](https://etccooperative.org/) was coming to an end and I was seriously interested in opportunities at [Rootstock](https://rootstock.io/), but things did not quite come together.
+
+<figure class="rootstock-video">
+  <div class="rootstock-video-wrap">
+    <iframe src="https://www.youtube.com/embed/RpYuxzMA2wY" title="Union: The Next Generation Bitcoin Bridge - Sergio Demian Lerner" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen loading="lazy"></iframe>
+  </div>
+  <figcaption><a href="https://www.linkedin.com/in/selerner/" target="_blank" rel="noopener">Sergio Demian Lerner</a>: <em>Union: The Next Generation Bitcoin Bridge</em> (<a href="https://powsummit.com/" target="_blank" rel="noopener">POW Summit 2024</a>)</figcaption>
+</figure>
 
 I met with [Diego](https://www.linkedin.com/in/diegogutierrezzaldivar/) again at [Devconnect](https://devconnect.org/) in Buenos Aires in November 2025, just as he [announced his return](https://x.com/BobSummerwill/status/1991671136762098047) to the CEO role at [RootstockLabs](https://www.rootstocklabs.com/), but it was only in November of this year where the stars finally aligned, with me being available and [RootstockLabs](https://www.rootstocklabs.com/) looking for a CTO.
 
