@@ -12,7 +12,7 @@ excerpt: "I am delighted to announce that I joined RootstockLabs as CTO earlier 
 .announcement-banner { background: #f7f7f7; border-left: 4px solid #1F3A5F; padding: 1em 1.25em; margin: 0 0 2em; }
 .announcement-banner p:last-child { margin-bottom: 0; }
 .rootstock-single { margin: 0 0 2em; }
-.rootstock-single img { width: 100%; max-width: 420px; height: auto; border: 1px solid #eee; border-radius: 4px; display: block; }
+.rootstock-single img { width: 100%; height: auto; border: 1px solid #eee; border-radius: 4px; display: block; }
 .rootstock-single figcaption { font-size: 1.3rem; line-height: 1.5; color: #666; margin-top: 0.5em; }
 .rootstock-video { margin: 0 0 2em; }
 .rootstock-video-wrap { position: relative; width: 100%; aspect-ratio: 16 / 9; }
