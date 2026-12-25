@@ -1,7 +1,7 @@
 ---
 layout: page
-title: "Software supply chain and the future of open source workflows"
-permalink: /software-supply-chain/
+title: "Building in private, shipping in public: open source workflows in the age of AI"
+permalink: /building-in-private-shipping-in-public/
 excerpt: "Some thoughts on how AI-driven security and supply chain risks will force open source and blockchain projects like Rootstock to rethink how they build and ship software."
 sitemap: false
 ---
