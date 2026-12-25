@@ -1,9 +1,6 @@
 ---
 layout: post
 title: "Building in private, shipping in public: open source workflows in the age of AI"
-permalink: /building-in-private-shipping-in-public/
-redirect_from:
-  - /2026-12-24/building-in-private-shipping-in-public/
 date: 2026-12-24 23:00:00 +0000
 author: Bob Summerwill
 featured_image: /assets/building-in-private-shipping-in-public/containers-barcelona.jpg
