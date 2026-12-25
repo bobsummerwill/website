@@ -52,7 +52,7 @@ For similar reasons, it may be best not to run a public issue tracker either. Yo
 
 ## Shrinking external dependencies
 
-We must drastically minimize external dependencies to cut supply chain exposure. Only the largest and most complex projects should remain as packages we consume, and those must all be open source. I think the days of [npm](https://www.npmjs.com/) sprawl are numbered. For smaller pieces of functionality, agents can write most of the code directly, or teams can slurp just the narrow subset of a package they actually need into their own monorepo. It is similar in spirit to unikernels, only finer grained, down to specific codepaths.
+We must drastically minimize external dependencies to cut supply chain exposure. Only the largest and most complex projects should remain as packages we consume, and those must all be open source. The days of [npm](https://www.npmjs.com/) sprawl are numbered. For smaller pieces of functionality, agents can write most of the code directly, or teams can slurp just the narrow subset of a package they actually need into their own monorepo. It is similar in spirit to unikernels, only finer grained, down to specific codepaths.
 
 <figure class="post-figure">
   <a href="/assets/building-in-private-shipping-in-public/cargo-ship-hamburg.jpg" target="_blank" rel="noopener"><img src="/assets/building-in-private-shipping-in-public/cargo-ship-hamburg.jpg" alt="Container ship moored at Eurogate Container Terminal in Hamburg" loading="lazy"></a>
