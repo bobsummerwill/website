@@ -1,6 +1,9 @@
 ---
 layout: post
 title: "Joining RootstockLabs as CTO"
+permalink: /rootstock/
+redirect_from:
+  - /2026-12-21/joining-rootstocklabs-as-cto/
 date: 2026-12-21 00:01:00 +0000
 author: Bob Summerwill
 featured_image: /assets/rootstock/rootstock-team.jpg
