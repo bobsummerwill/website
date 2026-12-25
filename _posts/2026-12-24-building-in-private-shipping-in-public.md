@@ -59,11 +59,11 @@ I also think we need to drastically minimize external dependencies to cut down s
   <figcaption>A Jenga tower. Photo by <a href="https://www.flickr.com/photos/24484507@N00/8365635270" target="_blank" rel="noopener">foilman</a> (<a href="https://creativecommons.org/licenses/by-sa/2.0/" target="_blank" rel="noopener">CC BY-SA 2.0</a>).</figcaption>
 </figure>
 
-## Working privately and shipping on an Android release model
+## Working privately and shipping on an Android Open Source Project (AOSP) release model
 
 Another security practice I think we are heading toward is only doing releases after extensive security, performance, and correctness testing. That probably means not making day-to-day commits available publicly, because you cannot know ahead of time whether a given change exposes a vulnerability. Until you know, you do not want any of it out in the open, and you may want to squash history before publishing.
 
-In practice, I think that points toward an [Android](https://source.android.com/)-style release model: develop privately, test thoroughly, and publish commits with comments (sanitized if needed) at release points rather than working in public. Teams might not even use private [GitHub](https://github.com/) repos or forks for active development, instead working on a self-hosted [Gitea](https://about.gitea.com/) instance (or similar), cutting private releases directly from there when required, and only flushing to [GitHub](https://github.com/) at public release points.
+In practice, I think that points toward an [Android Open Source Project (AOSP)](https://source.android.com/)-style release model: develop privately, test thoroughly, and publish commits with comments (sanitized if needed) at release points rather than working in public. Teams might not even use private [GitHub](https://github.com/) repos or forks for active development, instead working on a self-hosted [Gitea](https://about.gitea.com/) instance (or similar), cutting private releases directly from there when required, and only flushing to [GitHub](https://github.com/) at public release points.
 
 ## Where this leaves us
 
