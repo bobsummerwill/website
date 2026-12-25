@@ -2,11 +2,11 @@
 layout: page
 title: "Building in private, shipping in public: open source workflows in the age of AI"
 permalink: /building-in-private-shipping-in-public/
-excerpt: "Some thoughts on how AI-driven security and supply chain risks will force open source and blockchain projects like Rootstock to rethink how they build and ship software."
+excerpt: "Some thoughts on how AI-driven security and supply chain risks will force open source and blockchain projects to rethink how they build and ship software."
 sitemap: false
 ---
 
-I have been thinking a lot about the future of open source workflows, and especially what will be necessary for blockchain projects like [Rootstock](https://rootstock.io/) as AI changes the security math.
+I have been thinking a lot about the future of open source workflows, and especially what will be necessary for blockchain projects as AI changes the security math.
 
 A lot of the habits open source communities have relied on for decades assume that obscurity, friction, and slow human review buy you time. I do not think those assumptions hold anymore.
 
@@ -16,9 +16,9 @@ AI-assisted reverse engineering means that having any source change in public (e
 
 ## Secret rollouts and the reversal of trust minimization
 
-If a vulnerability requires more than 51% of miners to run new binaries to keep the network safe, that deployment has to happen completely secretly before any source or binaries are released publicly. That probably looks a lot like "run these binaries and trust me bro", although if handing out binaries is already equivalent to handing over fully documented source commits, giving trusted operators source may not be any worse. Either way, this is a complete reversal of trust minimization. You end up relying on personal, high-trust relationships.
+If a vulnerability requires sufficient block producers to run new binaries to keep the network safe, that deployment has to happen completely secretly before any source or binaries are released publicly. That probably looks a lot like "run these binaries and trust me bro", although if handing out binaries is already equivalent to handing over fully documented source commits, giving trusted operators source may not be any worse. Either way, this is a complete reversal of trust minimization. You end up relying on personal, high-trust relationships.
 
-The same problem shows up for vulnerabilities that affect wallets and other hosted infrastructure providers. You need the same secret rollout flow, except 51% is not enough. Potentially every affected provider has to apply the fix quietly before anything goes public.
+The same problem shows up for vulnerabilities that affect wallets and other hosted infrastructure providers. You need the same secret rollout flow, except reaching sufficient block producers is not enough. Potentially every affected provider has to apply the fix quietly before anything goes public.
 
 Worst of all are vulnerabilities that affect every node runner. There is no way to coordinate that secretly. The only option is to publish source and binaries together and push an urgent "fix this right now" release.
 
@@ -44,4 +44,4 @@ In practice, that points toward an [Android](https://source.android.com/)-style 
 
 ## Where this leaves us
 
-None of this is the open source world I grew up with, and a lot of it feels uncomfortable if you care about decentralization and trust minimization. Developing in public was how open source projects built trust in the first place. Still, workflows have to match the threat model we actually face. For high-stakes projects like [Rootstock](https://rootstock.io/), staying open source in the age of AI probably means keeping the published code open while doing far more of the development, dependency management, and security response behind closed doors.
+None of this is the open source world I grew up with, and a lot of it feels uncomfortable if you care about decentralization and trust minimization. Developing in public was how open source projects built trust in the first place. Still, workflows have to match the threat model we actually face. For high-stakes projects, staying open source in the age of AI probably means keeping the published code open while doing far more of the development, dependency management, and security response behind closed doors.
