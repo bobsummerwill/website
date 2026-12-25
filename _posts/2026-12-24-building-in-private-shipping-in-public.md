@@ -55,8 +55,8 @@ For similar reasons, it may be best not to run a public issue tracker either. Yo
 I also think we need to drastically minimize external dependencies to cut down supply chain exposure. In my view, only the largest and most complex projects should remain as packages we consume, and those must all be open source. I think the days of [npm](https://www.npmjs.com/) sprawl are numbered. For smaller pieces of functionality, agents can write most of the code directly, or teams can slurp just the narrow subset of a package they actually need into their own monorepo. It is similar in spirit to unikernels, only finer grained, down to specific codepaths.
 
 <figure class="post-figure">
-  <a href="/assets/building-in-private-shipping-in-public/network-cables.jpg" target="_blank" rel="noopener"><img src="/assets/building-in-private-shipping-in-public/network-cables.jpg" alt="Dense bundle of network cables connected to a switch" loading="lazy"></a>
-  <figcaption>Network cables and switch. Photo by <a href="https://commons.wikimedia.org/wiki/File:Network_cables_and_switch.jpg" target="_blank" rel="noopener">ProjectManhattan</a> (<a href="https://creativecommons.org/licenses/by-sa/3.0/" target="_blank" rel="noopener">CC BY-SA 3.0</a>).</figcaption>
+  <a href="/assets/building-in-private-shipping-in-public/jenga-tower.jpg" target="_blank" rel="noopener"><img src="/assets/building-in-private-shipping-in-public/jenga-tower.jpg" alt="A precarious Jenga tower of stacked wooden blocks" loading="lazy"></a>
+  <figcaption>A Jenga tower. Photo by <a href="https://www.flickr.com/photos/24484507@N00/8365635270" target="_blank" rel="noopener">foilman</a> (<a href="https://creativecommons.org/licenses/by-sa/2.0/" target="_blank" rel="noopener">CC BY-SA 2.0</a>).</figcaption>
 </figure>
 
 ## Working privately and shipping on an Android release model
