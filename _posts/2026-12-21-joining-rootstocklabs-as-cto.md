@@ -42,7 +42,7 @@ excerpt: "I am delighted to announce that I joined RootstockLabs as CTO earlier 
 
 [Rootstock](https://rootstock.io/) is *Bitcoin's Finance Layer*, the first Bitcoin sidechain, live since 2018. It combines Bitcoin's security and store of value with Ethereum's programmability: EVM-compatible smart contracts, merge-mined with leading Bitcoin miners, and 100% uptime since launch.
 
-[RootstockLabs](https://www.rootstocklabs.com/) describes its mission as "making Bitcoin work for everyone": building infrastructure for Bitcoin-secured financial applications, and working with developers, fintechs and institutions to bring payments, savings, borrowing, investment and cross-border use cases to market, laying the foundations of onchain capital markets secured by Bitcoin.
+The [RootstockLabs](https://www.rootstocklabs.com/) mission is "making Bitcoin work for everyone": building infrastructure for Bitcoin-secured financial applications, and working with developers, fintechs and institutions to bring payments, savings, borrowing, investment and cross-border use cases to market, laying the foundations of onchain capital markets secured by Bitcoin.
 
 I have been a friend of [Rootstock](https://rootstock.io/) for many, many years. I first met [Diego](https://www.linkedin.com/in/diegogutierrezzaldivar/) and [Sergio](https://www.linkedin.com/in/selerner/) in 2018-2019, and we have been pursuing very parallel paths through the years with [Ethereum Classic](https://ethereumclassic.org/) and [Rootstock](https://rootstock.io/).
 
